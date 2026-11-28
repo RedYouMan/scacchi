@@ -1217,12 +1217,8 @@ Alla fine, se proprio volete vedere se tutto è ok, potreste spostare il file mo
 Fate attenzione che se in cartella elenco esiste già il file pgn di quel giocatore, le informazioni dei nuovi txt si accoderanno alle precedenti, cosa utile se volete mettere insieme tutte le vostre partite.
   
 Segnalazioni
-Per segnalazioni di bug o altro scrivete a:
+Per dubbi scrivete a:
 rosturco.na@gmail.com 
-Inserite nella email la posizione dei pezzi attraverso il file di sospensione della partita, segnalando anche la versione di scacchi che state usando e la descrizione del problema.
-Utile sarebbe mettere nella email anche il contenuto della console scacchi-start, stando su essa e facendo Ctrl-A e Ctrl-C, il tutto da incollare con Ctrl-V nella email.
-Se state giocando in vpn online utile anche il contenuto del file server.log
-Si ringrazia la Community per le sue segnalazioni che fanno crescere il prodotto italiano a favore dei non vedenti.
 
 Conclusioni
 L'applicativo Scacchi-it presentato coglie vari aspetti importanti:
