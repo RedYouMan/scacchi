@@ -3,6 +3,9 @@ NOTE PER GLI SVILUPPATORI
 Rosario Turco
 
 Settembre 2026
+
+Stato del progetto al 15 novembre 2026: terminate tutte le funzionalità necessarie per l'ecosistema. 
+
 Premessa
 Tieni presente che sono non vedente e ho 66 anni. Sono un ingegnere, ricercatore indipendente e ho impiegato da solo 14 mesi per progettare, implementare e rendere Scacchi-it funzionante, oltre a rimuovere i bug segnalatomi o che trovavo.
 Sui test mi hanno aiutato le persone del gruppo NV&V: in particolare Francesco Longobardi, Mario Turco e Luigi Racioppi.
@@ -108,6 +111,8 @@ Ho scelto Windows solo per una questione di numero: in Italia le postazioni wind
 Spero che in futuro altri progetti, discendenti da Scacchi-it, possano farne il porting. Il consiglio è aspettare la maturazione completa di Scacchi-it.
 Un ecosistema come Scacchi-it ha poco senso di essere portato come semplice APP su iOS.
 
+La scelta di windows è dovuta anche alla politica di Microsoft di retrocompatibilità garantita con le nuove versioni di sistema operativo che nasceranno, permettendo il funzionamento di applicativi vecchi.
+ 
 Server di massa o offline
 Scacchi-it per scelta è offline innanzitutto (offline-first). Questo per la inclusione paritaria e la democratizzazione della cultura scacchistica, per aiutare scuolecon basso budget e le famiglie meno abbienti. L'online tramite vpn Hamachi aiuta ad evitare l'isolamento dei non vedenti, consentendo loro di trovare un amico online con cui giocare, se in famiglia non fosse possibile. La configurazione Hamachi è superabile sia con un manuale molto dettagliato, sia per addestramento dei non vedenti da parte di un istruttore fsi.
 Prima c'era il nulla per i non vedenti, per l'addestramento e possibilità di giocare a casa gratuitamente, in modo semplice e accessibile al 100%. Non era possibile nemmeno partecipare ad un corso fsi se non attrezzato e nemmeno in un corso con vedenti.  
