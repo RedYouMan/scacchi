@@ -1185,13 +1185,20 @@ Agli istruttori si raccomanda sempre di controllare i file generati alla fine.
 Si consiglia, infine, agli istruttori di mettere la cartella Database al di fuori della cartella Scacchi-it, in tal modo nei casi di aggiornamento della versione non si dovrà intervenire sul Database.
 
 Diagrammi
-Nella cartella diagrammi si trova la utility make-FEN2SVG.exe che può produrre una immagine con estensione svn a partire da una FEN, che avete estratto dalla scacchiera con Ctrl-E oppure ottenuta da qualche portale.
+Nella cartella diagrammi si trova la utility make-FEN2SVG.exe che può produrre una immagine con estensione svg a partire da una FEN, che avete estratto dalla scacchiera con Ctrl-E oppure ottenuta da qualche portale.
 
-Lo usage lo otterrete digitando:
+Se digitate 
 make-FEN2SVG return
+vi crea diagramma.svg con la scacchiera inizializzata con tutti i pezzi nella posizione iniziale.
+ 
+Potete digitare il comando anche in minuscolo: make-fen2svg.
+
+Lo usage lo otterrete, invece, digitando:
+make-fen2svg - return
+Attenzione serve il trattino per avere lo usage.
 
 Va usata nel seguente modo:
-make-FEN2SVG "FEN tra virgolette" <nome-img.svg> 
+make-fen2svg "FEN tra virgolette" <nome-img.svg> 
 
 Ho inteso usare la fen per fare una sola utility. Una ROTN la caricate su scacchiera ed estraete la FEN con Ctrl-E.
 

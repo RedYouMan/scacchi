@@ -183,7 +183,6 @@ int main(int argc, char *argv[])
     const std::string defaultFen = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1";
     const char *fen = argc == 1 ? defaultFen.c_str() : (argc == 3 ? argv[1] : nullptr);
     const char *outputPath = argc == 1 ? "diagramma.svg" : (argc == 3 ? argv[2] : nullptr);
-
     if (argc != 1 && argc != 3)
     {
         usage(argv[0]);
