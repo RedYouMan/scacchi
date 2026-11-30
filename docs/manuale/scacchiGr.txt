@@ -462,7 +462,9 @@ La ROTN che esamineremo di seguito è importante perchè su Internet e sui libri
 Essa è una estensione della notazione algebrica per rendere un applicativo di scacchi di tipo open data.
 La paternità di essa è tutelata dal copyright di Scacchi-it.
 Il nome ROTN  sta per Readable Ordered Text Notation.
-La ROTN interviene nelle posizioni da creare e caricare: sospensione partita, caricamento partita sospesa, caricamento problema o puzzle da risolvere. Scacchi-it, invece, utilizza una efficace tecnica di accessibilità per gli screen reader dicendo con sintesi vocale la casa su cui ci si muove, se è presente un pezzo e quale, se la casa è vuota.
+La ROTN è un meccanismo interno della scacchiera, invisibile e discreto, per definire la posizione sulla scacchiera, non sostituendo nessuno standard attuale, ma aiuta a dare conformità by design e fluidità di sintesi vocale agli screen reader.
+La ROTN interviene nelle posizioni da creare e caricare: sospensione partita, caricamento partita sospesa, caricamento problema o puzzle da risolvere, rotazione scacchiera. Scacchi-it, invece, utilizza un sottoinsieme di essa per una efficace tecnica di accessibilità per gli screen reader dicendo con sintesi vocale la casa su cui ci si muove, se è presente un pezzo e quale, se la casa è vuota.
+Giocando con Scacchi-it non troverete nessun punto in cui si parla di ROTN da ricordare, a meno dei comandi incolla che servono per il transito di dati,ovvero si copia il dato da qualche parte e si incolla in Scacchi-it.
 Non esiste nessun problema di conversione mentale da un formato ad un altro se si passa ad un'altro applicativo di scacchi o portale.
 L'utilizzo della ROTN prevede un basso carico cognitivo e una buona curva di apprendimento.
 Approfondimenti su neuroscienze, psicologia, epistemologia sono presenti sul blog dell'autore tra Luglio e Novembre 2026 al link:
@@ -472,6 +474,7 @@ Quest'ultimo tipo di documentazione interessa, attraverso metodologia, analisi v
 Come si scrive un problema o una posizione
 
 La ROTN è un file testuale fatto di descrittori seguiti da valori. Tutti i campi descrittori sono obbligatori e V: va messo dopo T: e prima degli altri rimanenti.
+Qui descriviamo come è fatto un file con la ROTN, ma vedremo in seguito l'esistenza del simpleEditor, che semplifica la scrittura di una ROTN.
 
 *Esempio ROTN*
 T:Matto in una mossa
@@ -532,8 +535,12 @@ Inoltre l'applicativo obbligatoriamente ruota la scacchiera secondo V.
 Vantaggi della ROTN
 La ROTN unisce i vantaggi di una immagine con quelli della notazione algebrica più sintetica rispetto alla FEN.
 Infatti aggiunge il testo (T:) che valorizza il momento artistico e clou della posizione, inoltre aggiunge il punto di vista da cui guardare e giocare la partita. Un programma di scacchi in base a V: può ruotare la scacchiera al caricamento della posizione. La sinteticità della notazione algebrica rende più rapidamente intuibile la posizione.
+Qui faremo la distinzione tra ROTN e FEN, ma non per sostituire uno standard, ma solo, come vedremo, per far comprendere che in termini di Universal Design e di Universal Design for Learning, è la posizione architetturale non adatta dove viene proposta: davanti agli occhi umani o davanti agli screen reader.
 
-Per comprendere meglio i limiti di una fen esaminiamo come è fatta.
+Per guidare un'auto non serve mettersi nel motore. Determinati formati standard dovrebbero negli applicativi essere collocati "sotto cofano", molto efficaci con motori come stockfish, ma non adatti per la interazione uomo macchina (HCI).
+Questo non significa dover fare a meno di efficaci e fondamentali standard. 
+
+Per comprendere meglio, a tale fine, i limiti di una fen esaminiamo come è fatta.
 
 fu ideata da Steven J. Edwards estendendo il Forsyth's system ideato per l'uso del calcolatore. La sua forma,inizialmente, era dovuta al tentativo di risparmiare la quantità di memoria nel registrare delle informazioni.
 Difatti i componenti di una stringa FEN (6 parti) sono:
@@ -568,7 +575,7 @@ N:Rf7;Dg1;
 M:N
 P:34;
 
-un ultima osservazione: la vera forza di Scacchi-it e ROTN non è evidente. 
+un ultima osservazione: la vera forza della ROTN non è evidente. 
 Mi permette di piazzare qualsiasi posizione in 3 secondi e testare: matto, stallo, arrocco, en passant e qualsiasi altra posizione complicata, senza dover giocare 40 mosse ogni volta.
 
 Questo diventa anche un vantaggio per gli istruttori di scacchi: la rapidità con cui creare una posizione didattica o un database di posizioni è elevata, con basso sforzo cognitivo.
@@ -586,12 +593,13 @@ Se in un ebook, oltre alla immagine, viene mostrata la ROTN, col copia e incolla
 Questo migliorerebbe anche le possibilità editoriali di un libro in versione e-book allargando il proprio pubblico anche tra i non vedenti.
 
 La ROTN, inoltre, rende open data l'applicativo Scacchi-it in modo bidirezionale: consente di sospendere una partita e di riprenderla più tardi, come pure scrivere o copiare problemi e caricarli per la loro soluzione.
-Per cui la giusta definizione della rot notation è che essa estende la notazione algebrica e rende open data un applicativo di scacchi, consentendo di interagire con esso in due direzioni e aggiungendo la sintesi vocale e i vantaggi di una immagine.
+Per cui la giusta definizione della ROTN è che essa estende la notazione algebrica e rende open data un applicativo di scacchi, consentendo di interagire con esso in due direzioni e aggiungendo la sintesi vocale e i vantaggi di una immagine.
 Una definizione più sintetica è che la ROTN rende una immagine testuale.
 
 La ROTN funge anche da lingua interna a Scacchi-it di interscambio con altri formati esterni come la fen o possibili formati futuri.
 
 I vecchi problemi delle applicazionipoco tiflologiche 
+In questo paragrafo vediamo un altro punto di vista della problematica.
 Le criticità principali, ampiamente documentate anche dalla comunità diaccessibilità digitale, sono:
 
 1. Assenza di semantica e "Label Deprivation"
@@ -611,13 +619,11 @@ I principi progettuali di ROTN sono:
 -   Compatibilità totale: non richiede nuovi software. Funziona con qualsiasi screen reader già in uso, perché parla il linguaggio del testo.
 
 L'obiettivo non è sostituire la FEN tra motori, ma fornire un formato di 
-interscambio e pubblicazione orientato all'uomo e all'accessibilità, là 
-dove la FEN fallisce.
-
+interscambio e pubblicazione orientato all'uomo e all'accessibilità. 
 Per questi motivi Scacchi-it è un efficace strumento di scacchi tiflologico.
 
 La ROTN non sostituisce nessuno standard
-E' importante capire:
+E' importante riassumere e capire:
 1. la ROTN è un meccanismo interno della scacchiera, che offre i vantaggi precedentemente detti
 2. la ROTN non sostituisce FEN e pgn
 3. per la Universal Design e la Universal Design for Learning i formati non devono stare nè davanti agli occhi dei vedenti nè davanti agli screen reader, ma devono essere trasparenti ad essi
