@@ -460,7 +460,7 @@ Nel caso di nostri problemi, il computer potrebbe evidenziare delle cose a cui n
 ROTN
 La ROTN che esamineremo di seguito è importante perchè su Internet e sui libri le partite o i problemi mostrano solo diagrammi (immagini), che un non vedente non può utilizzare. La RoT Notation descrive, più efficacemente di una FEN Notation,  lo scopo della posizione, come sono dislocati tutti i pezzi, il punto di vista da cui mettersi, chi muove e il numero di mossa da cui partire. 
 Essa è una estensione della notazione algebrica per rendere un applicativo di scacchi di tipo open data.
-La paternità di essa è tutelata dal copyright di Scacchi-it.
+La paternità è tutelata dal copyright e dalla registrazione su Zenodo.org (CERN)di  di Scacchi-it e della ROTN.
 Il nome ROTN  sta per Readable Ordered Text Notation.
 La ROTN è un meccanismo interno della scacchiera, invisibile e discreto, per definire la posizione sulla scacchiera, non sostituendo nessuno standard attuale, ma aiuta a dare conformità by design e fluidità di sintesi vocale agli screen reader.
 La ROTN interviene nelle posizioni da creare e caricare: sospensione partita, caricamento partita sospesa, caricamento problema o puzzle da risolvere, rotazione scacchiera. Scacchi-it, invece, utilizza un sottoinsieme di essa per una efficace tecnica di accessibilità per gli screen reader dicendo con sintesi vocale la casa su cui ci si muove, se è presente un pezzo e quale, se la casa è vuota.
@@ -474,7 +474,7 @@ Quest'ultimo tipo di documentazione interessa, attraverso metodologia, analisi v
 Come si scrive un problema o una posizione
 
 La ROTN è un file testuale fatto di descrittori seguiti da valori. Tutti i campi descrittori sono obbligatori e V: va messo dopo T: e prima degli altri rimanenti.
-Qui descriviamo come è fatto un file con la ROTN, ma vedremo in seguito l'esistenza del simpleEditor, che semplifica la scrittura di una ROTN.
+Qui descriviamo come è fatto un file con la ROTN, ma vedremo in seguito l'esistenza del simpleEditor, che semplifica e guida  la scrittura di una ROTN.
 
 *Esempio ROTN*
 T:Matto in una mossa
@@ -534,7 +534,7 @@ Inoltre l'applicativo obbligatoriamente ruota la scacchiera secondo V.
 
 Vantaggi della ROTN
 La ROTN unisce i vantaggi di una immagine con quelli della notazione algebrica più sintetica rispetto alla FEN.
-Infatti aggiunge il testo (T:) che valorizza il momento artistico e clou della posizione, inoltre aggiunge il punto di vista da cui guardare e giocare la partita. Un programma di scacchi in base a V: può ruotare la scacchiera al caricamento della posizione. La sinteticità della notazione algebrica rende più rapidamente intuibile la posizione.
+Infatti aggiunge il testo (T:) che valorizza il momento artistico e clou della posizione o da consigli tecnici, inoltre aggiunge il punto di vista da cui guardare e giocare la partita. Un programma di scacchi in base a V: può ruotare la scacchiera al caricamento della posizione. La sinteticità della notazione algebrica rende più rapidamente intuibile la posizione.
 Qui faremo la distinzione tra ROTN e FEN, ma non per sostituire uno standard, ma solo, come vedremo, per far comprendere che in termini di Universal Design e di Universal Design for Learning, è la posizione architetturale non adatta dove viene proposta: davanti agli occhi umani o davanti agli screen reader.
 
 Per guidare un'auto non serve mettersi nel motore. Determinati formati standard dovrebbero negli applicativi essere collocati "sotto cofano", molto efficaci con motori come stockfish, ma non adatti per la interazione uomo macchina (HCI).
@@ -579,6 +579,9 @@ un ultima osservazione: la vera forza della ROTN non è evidente.
 Mi permette di piazzare qualsiasi posizione in 3 secondi e testare: matto, stallo, arrocco, en passant e qualsiasi altra posizione complicata, senza dover giocare 40 mosse ogni volta.
 
 Questo diventa anche un vantaggio per gli istruttori di scacchi: la rapidità con cui creare una posizione didattica o un database di posizioni è elevata, con basso sforzo cognitivo.
+
+Le regole espresse in EBNF ISO 14977 nella specifica formale della ROTN e l'ordine fisso dei descrittori, permette anche ad una AI di poterci lavorare in applicativi LLM senza errori, potendo creare posizioni o fare analisi di posizioni.
+  
 Come si nota la fen ha anche altre due barriere invisibili all'accessibilità:
 - la lingua: K, k, Q, q, B, b etc.
 - la non immediata comprensione: occorre farsi dei calcoli per capire la posizione dei pezzi(sforzo cognitivo)
@@ -624,13 +627,18 @@ Per questi motivi Scacchi-it è un efficace strumento di scacchi tiflologico.
 
 La ROTN non sostituisce nessuno standard
 E' importante riassumere e capire:
-1. la ROTN è un meccanismo interno della scacchiera, che offre i vantaggi precedentemente detti
+1. la ROTN è un meccanismo interno della scacchiera, invisibile e discreto,che offre i vantaggi precedentemente detti
 2. la ROTN non sostituisce FEN e pgn
 3. per la Universal Design e la Universal Design for Learning i formati non devono stare nè davanti agli occhi dei vedenti nè davanti agli screen reader, ma devono essere trasparenti ad essi
 4. la ROTN non critica l'esistenza della FEN o di una pgn, ottimi strumenti, ma critica il livello logico architetturale dove vengono tradizionalmente posizionati, non favorendo il carico cognitivo
 5. maggiore è il carico cognitivo di un formato, minore è la quantità di memoria utilizzabile da un giocatore
 6. Nel caso degli screen reader esiste un problema di accessibilità digitale che non permette una lettura lineare, fluida
 7. La trasparenza di essi, , compresa la ROTN, si ottiene posizionandoli ad un livello architetturale inferiore ("dentro al cofano"). Ad esempio la FEN  sotto cofano è indispensabile per lavorare con i comandi uci con stockfish, rendendo  minore il carico cognitivo. Il concetto semplice è "Per guidare un'auto non mi devo mettere nel motore, ma sui sedili".
+
+Perchè Scacchi-it e la ROTN
+Qua sottolineamo la validità di Scacchi-it e della ROTN in termini di didattica, scopo primario di questi strumenti. Nella fascia di età 6-13 anni è fondamentale appassionare i bambini e ragazzi favorendo basso carico cognitivo, divertimento e molto gioco. La FEN e pgn sono standard che possono essere imparati in 10 minuti successivamente, senza provocare abbandoni prematuri. 
+Scacchi-it accompagna il giocatore, vedente o non vedente, fino a Maestro per l'addestramento da solo a casa per imparare aperture, giocare contro stockfish, contro amici, nei circoli sia offline che online: in rete locale in un circolo o anche da casa con VPN privata Hamachi o altro tipo. Offre, infine, la possibilità di analisi delle partite col coachGame e una AI, fornisce la definizione delle metriche di Human Interaction Cognition da calcolare e mettere in un registro dei progressi per valutare i miglioramenti nel tempo.
+Tutto questo senza account, senza pubblicità che provoca latenze, senza tracciamento dei propri dati privati e laddove non esiste Internet o con scarsa stabilità, permette di giocare offline e gratuitamente. Questo trasforma Scacchi-it in uno strumento di gioco alla pari simmetrico, tra vedenti e non vedenti, democratico dando la possibilità di conoscere e usare le stesse cose e adatto anche ai meno abbienti o alle scuole prive di budget.    
 
 La funzionalità validaFEN
 Se volete verificare se una stringa è effettivamente una FEN valida potete usare validaFEN.
