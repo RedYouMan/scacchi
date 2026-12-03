@@ -646,7 +646,7 @@ Se lo fai con la FEN:
 -devi partire da sopra come nero, da sinistra a destra scendendo, contare tutte le caselle vuote e segnarle come numero, mettere il pezzo dove serve col carattere inglese, mettere gli slash dentro la stringa e mai ad inizio o alla fine, occorre stare attenti di non mettere sotto scacco un re o in stallo a meno che non sia quello il caso, controllare di aver messo il numero giusto di pezzi del bianco e del nero, chi ha il tratto, gli arrocchi, l'enpassant, il numero relativo alle 50 mosse, il numero di mossa 
 - quando hai finito occorre un programma di validazione della stringa: ad occhio non si vedono gli errori.
 - basta un errore e occorre rivedere l'intera stringa
-- una AI con LLM è predittiva potrebbe facilmente errare in uno diquesti passaggi: potrebbe mettere un pezzo in più o in meno, mettere un re sotto scacco etc. E per essere sicuri serve un validazione esterna, nonostante che la FEN abbia delle regole 
+- una AI con LLM è predittiva potrebbe facilmente errare in uno diquesti passaggi: potrebbe mettere un pezzo in più o in meno, mettere un re sotto scacco etc. E per essere sicuri serve una validazione esterna, nonostante che la FEN abbia delle regole 
 
 La ROTN ha descrittori fissi ed è più semplice e naturale a scriverla sia da umano , da simpleEditor e da AI. Gli errori sono visibili a occhio e la velocità di scrittura è nettamente superiore per tutti e tre casi.
 è un elenco d quello che hai in quel momento e la validazione può farla direttamente il programma di scacchi mentre la carica.
