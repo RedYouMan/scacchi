@@ -31,6 +31,8 @@ Il risultato di una tale idea comporta un progetto non solo open source, dove pu
 
 La specifica formale ROTN è bilingue, anche per pezzi espressi in inglese, per dare modo anche all'estero di essere utilizzata.
 
+Fai attenzione, il non voler comprendere l'utilità della ROTN come meccanismo interno per motivi di esistenza della FEN è come non consentire in informatica l'utilizzo della matrice per la rappresentazione interna della scacchiera. 
+
 Non fare l'errore di credere che la ROTN sostituisca qualche standard: non sostituisce nè lo standard pgn, nè la FEN.Piuttosto si aggiunge come utile strumento ulteriore a vantaggio dei non vedenti e degli screen reader.
 Sopra abbiamo detto che, volendo la ROTN si adopera anche come trasformatore da una lingua ad un'altra là dove veramente è necessario. Scacchi-it stesso dispone del comando incolla-FEN.
 Nel caso della pgn, però non si deve mettere la ROTN come tramite; difatti  lo standard pgn è già molto efficace basandosi su una notazione algebrica.
