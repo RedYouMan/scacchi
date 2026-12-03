@@ -40,11 +40,10 @@ Molti altri vantaggi sono stati evidenziati sopra.
 Non si deve modificare nessun chess engine come stockfish e analoghi, la FEN può sempre lavorare 'sotto cofano' in questi motori.
 La stessa pgn è da vedersi sotto cofano.
 
-I nuovi ebook potranno riportare sia diagrammi con ALT indicante una sintesi che la ROTN: con salva-spazio ovvero può essere scritta con dimensione caratteri minore: ma viene letta bene lo stesso dagli screen reader e si può fare il copia e incolla. In tal modo si soddisfano le esigenze visive di normodotati e di non vedenti.
+I nuovi ebook potranno riportare diagrammi insieme alla ROTN: con salva-spazio, ovvero può essere scritta con dimensione caratteri minore: ma letta bene lo stesso dagli screen reader con possibilità di copia e incolla. In tal modo si soddisfano le esigenze visive di normodotati e di non vedenti.
 
 I database didattici potranno proseguire con le nuove posizioni usando la ROTN, oppure un programma automaticamente potrà aggiornare tutto il database didattico con la ROTN.
-A tal proposito il simpleEditor fornito,
-che fa tutti i controlli possibili, accelera la scrittura di un Database di posizioni espresse in ROTN. Esso è testuale, destinato anche a istruttori non vedenti.
+A tal proposito il simpleEditor fornito,che fa tutti i controlli possibili, accelera la scrittura di un Database di posizioni espresse in ROTN. Esso è testuale, destinato anche a istruttori non vedenti.
 
 Se il mondo avesse seguito sempre la consuetudine non si avrebbe mai avuto innovazione.
 
@@ -64,7 +63,7 @@ Tra uomo e posizioni sulla scacchiera esiste uno strato software di primo livell
 Immagina se alle scuole elementari ci avessero insegnato una lettura e una scrittura complicata, oggi quante persone saprebbero leggere e scrivere? Gli abbandoni prematuri della scuola sarebbero stati elevati  o la scuola non sarebbe stata nemmeno iniziata.
 Scacchi-it è, esso stesso, la testimonianza pratica della utilità, semplicità, chiarezza e rapidità con cui si può lavorare con la ROTN per il gioco, lo studio, la didattica,  la inclusione e completa autonomia dei non vedenti, che possono apprendere le stesse cose dei normodotati nella stessa classe di corso.
 
-Scacchi-it semplifica il carico cognitivo, anche e soprattutto nella didattica: fen e pgn usati da esso, sono sotto-cofano. Per guidare un auto non è necessario sedersi dentro al motore.
+Scacchi-it riduce il carico cognitivo, anche e soprattutto nella didattica: fen e pgn usati da esso, sono sotto-cofano. Per guidare un auto non è necessario sedersi dentro al motore.
 
 Questo semplifica e avvicina rapidamente alla qualità del gioco, evidenziando subito le capacità dell'individuo di esprimere la sua forza intellettuale e divertendosi.
 
