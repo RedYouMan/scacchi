@@ -13,7 +13,7 @@ Una menzione particolare anche a mia moglie Maria Colonnese, con cui abbiamo mes
 L'immagine sul sito di Scacchi-it mi è stata fornita da Francesco Longobardi. 
 La parte git è stata scritta da mio figlio Mario Turco. La sua assistenza per problemi di accessibilità disseminati ovunque nel mondo dei computer, è stata basilare.
 
-Scacchi-it
+Introduzione A Scacchi-it
 Il progetto, totalmente italiano, è stato basato innanzitutto sulla inclusione paritaria, quindi agli scacchi a cui giocano contemporaneamente vedenti e non vedenti sulla stessa scacchiera, con mouse,  tasti e sintesi vocale, con autonomia dei non vedenti e pari possibilità di crescita cognitiva.
 Il mio sforzo principale è stato ideare e mettere a punto una notazione scacchistica più semplice come la ROTN, che permette la inclusione e la completa autonomia dei non vedenti.
 La ROTN è stata concepita nativamente per dare priorità all'esperienza utente delle persone con disabilità visiva, ma torna utile per molti altri casi. 
@@ -26,17 +26,19 @@ Il risultato di una tale idea comporta un progetto non solo open source, dove pu
 - mettere su database didattici più rapidamente
 - aggiungere alle immagini dei diagrammi nei libri ed ebook un formato per non vedenti semplice, dove col copia e incolla un non vedente può provare la posizione su una piattaforma come Scacchi-it
 - creare problemi o copiarli in formato ROTN
-- scrivere dispense, da parte degli istruttori fsi, in modo inclusivo
+- scrivere dispense, da parte degli istruttori in modo inclusivo
 - utilizzare la ROTN, grazie alla sua struttura rigida, per l'addestramento delle reti neurali trasformer per giocare a scacchi
 
 La specifica formale ROTN è bilingue, anche per pezzi espressi in inglese, per dare modo anche all'estero di essere utilizzata.
 
 Fai attenzione, il non voler comprendere l'utilità della ROTN come meccanismo interno per motivi di esistenza della FEN è come non consentire in informatica l'utilizzo della matrice per la rappresentazione interna della scacchiera. 
 
-Non fare l'errore di credere che la ROTN sostituisca qualche standard: non sostituisce nè lo standard pgn, nè la FEN.Piuttosto si aggiunge come utile strumento ulteriore a vantaggio dei non vedenti e degli screen reader.
-Sopra abbiamo detto che, volendo la ROTN si adopera anche come trasformatore da una lingua ad un'altra là dove veramente è necessario. Scacchi-it stesso dispone del comando incolla-FEN.
+Non fare l'errore di credere che la ROTN sostituisca qualche standard: non sostituisce nè lo standard pgn, nè la FEN. Piuttosto si aggiunge come utile strumento ulteriore, invisibile e discreto, a vantaggio dei non vedenti e degli screen reader.
+Sopra abbiamo detto che, volendo la ROTN si adopera anche come trasformatore da un formato ad un altro, là dove veramente è necessario. Scacchi-it stesso dispone del comando incolla-FEN.
 Nel caso della pgn, però non si deve mettere la ROTN come tramite; difatti  lo standard pgn è già molto efficace basandosi su una notazione algebrica.
+
 Molti altri vantaggi sono stati evidenziati sopra. 
+
 Non si deve modificare nessun chess engine come stockfish e analoghi, la FEN può sempre lavorare 'sotto cofano' in questi motori.
 La stessa pgn è da vedersi sotto cofano.
 
@@ -45,7 +47,7 @@ I nuovi ebook potranno riportare diagrammi insieme alla ROTN: con salva-spazio, 
 I database didattici potranno proseguire con le nuove posizioni usando la ROTN, oppure un programma automaticamente potrà aggiornare tutto il database didattico con la ROTN.
 A tal proposito il simpleEditor fornito,che fa tutti i controlli possibili, accelera la scrittura di un Database di posizioni espresse in ROTN. Esso è testuale, destinato anche a istruttori non vedenti.
 
-Se vuoi capire la differenza tra FEN e ROTN, pensa a tre casi: 
+Se vuoiveramente  capire la differenza tra FEN e ROTN, pensa a tre casi: 
 - istruttori che devono impostare una posizione su file per caricarla
 - sviluppatori che devono testare un casoscrivendo il file da caricare 
 - una AI con programma LLM che deve produrre un file da caricare
@@ -93,7 +95,10 @@ Scacchi-it non è un gioco per non vedenti. È una palestra neuroscientifica inc
 Ti invito a fare la seguente ricerca su Google inserendo la frase:
 curva di apprendimento negli scacchi attraverso l'ecosistema tiflologico Scacchi-it e la specifica formale ROTN carico cognitivo e abbandoni
 
-Sul mio blog https://redyouman.github.io/ nel 2026 tra Luglio e Novembre ho pubblicato un corpus di articoli che presentano le discipline e la bibliografia  relativa. Essi fanno da infrastruttura e cornice alla visione che ha portato alla creazione di Scacchi-it. 
+
+Sul mio blog https://redyouman.github.io/ nel 2026 tra Settembre e Novembre ho pubblicato un corpus di articoli su neuroscienza, psicologia, epistemologia, sociologia, didattica , metodologia e metriche come le Human Interaction Cognition (HIC) con la bibliografia  relativa. Essi fanno da infrastruttura e cornice alla visione che ha portato alla creazione di Scacchi-it. 
+Le metriche HIC sono importanti perchè non sono le solite metriche sulla precisione della mossa, gli errori etc ma danno una visione nel tempo dei progressi cognitivi di un giocatore o di un allievo.
+
 Ti invito a leggerli, insieme a quelli che troverai sul repository come importanti per i concetti di base e la specifica formale della ROTN. 
 
 Registrato su Zenodo (CERN) a cura di _Rosario Turco_
@@ -137,13 +142,16 @@ Non ha senso il confronto con i portali, esistenti da almeno 20 anni che hanno s
 
 Natura e uso
 Scacchi-it è un ecosistema tiflologico fortemente indicato alla didattica inclusiva paritaria e democratica,  soprattutto per i non vedenti. Gli strumenti presenti come il simpleEditor, le estensioni browser,  incollaFEN, incollaROTN, stockfish, coachFEN e coachGame gli consentono l'utilizzo anche dopo l'addestramento di primo livello per migliorarsi ulteriormente affrontando stockfish a livelli sempre superiori (21 livelli). L'orologio tiflologico locale consente ai non vedenti anche di superare l'ansia da torneo.
+L'orologio condiviso online consente la valutazione del tempo realmente consumato dai giocatori, senza latenze di rete.
 
 La GUI
-Scacchi-it possiede una scacchiera grafica in SFML (Simple Fast Multimedia Library) con pezzi realizzati in pgn. La console viene utilizzata per il tracciamento degli errori o comunque per i messaggi di andamento del gioco. Viene usata poco per l'inserimento di dati di input.
+Scacchi-it possiede una scacchiera grafica in SFML (Simple Fast Multimedia Library) con pezzi realizzati in png. La console viene utilizzata per il tracciamento degli errori o comunque per i messaggi di andamento del gioco. Viene usata poco per l'inserimento di dati di input.
 
-La scelta è voluta. Avere un pacchetto leggero e portable su chiavetta USB, offline-first e gratuito è un vantaggio anche per le scuole, senza installazioni complesse e con scarsa possibilità di Internet, il che rende possibile l'uso del gioco nei laboratori scolastici, mostrandosi semplice, democratico e per le fasce deboli familiari e istituzionali.
+Nel pacchetto non è presente stockfish, ma l'applicativo al primo scacchi-start lo scarica, vedi il manuale. La scelta è voluta: l'attuale stockfish è di 150 megabyte, superando il limite massimo depositabile su github di 100 mega e, soprattutto, per motivi di licenza GNU GPL . 
+Dopo una installazione su pc e copia su chiavetta, si disporrà di un pacchetto leggero e portable su chiavetta USB, offline-first e gratuito. É un vantaggio anche per le scuole, senza installazioni complesse e con scarsa possibilità di Internet, il che rende possibile l'uso del gioco nei laboratori scolastici, mostrandosi semplice, democratico e per le fasce deboli familiari e istituzionali.
+
 Quando interviene la ROTN
-La ROTN interviene nelle posizioni da creare e caricare: sospensione partita, caricamento partita sospesa, rotazione scacchiera, caricamento problema o puzzle da risolvere. Scacchi-it, invece, utilizza una efficace tecnica di accessibilità, sottoinsieme della ROTN, per gli screen reader dicendo con sintesi vocale la casa su cui ci si muove, se è presente un pezzo e quale, se la casa è vuota.
+La ROTN interviene nelle posizioni da creare e caricare: sospensione partita, caricamento partita sospesa, rotazione scacchiera, caricamento problema o puzzle da risolvere. Scacchi-it, invece, utilizza un suo sottinsieme come una efficace tecnica di accessibilità, per gli screen reader dicendo con sintesi vocale la casa su cui ci si muove, se è presente un pezzo e quale, se la casa è vuota.
 Non esiste nessun problema di conversione mentale da un formato ad un altro se si passa ad un'altro applicativo di scacchi o portale.
 
 Se date uno sguardo al Manuale completo, vi renderete conto delle molteplici utility fornite: dalle estensioni browser per prelevare FEN dai portali e tradurle immediatamente in ROTN, il simpleEditor, il make-pgn per convertire le partite registrate in pgn, il make-FEN2SVG per ottenere immagini delle posizioni da condividere, estractGame che nel gioco online produce dal server le partite in notazione algebriche che sottoposte a make-pgn vi fa ottenere il file pgn da caricare sul repository.
@@ -166,7 +174,7 @@ We shall rotate!
 Avvertenza: se hai clonato il repository è buona abitudine di aggiornarlo periodicamente con il comando git pull. Vedi di seguito il paragrafo su git.
 Fino a fine 2026 cercherò di arricchire il progetto con le funzionalità necessarie e la risoluzione di eventuali bug. .
 
-Introduzione
+Approfondiamo il progetto tecnicamente
 Il progetto Scacchi-it è un progetto tiflologico italiano,  gratuito, per piattaforma Windows, versioni 10 e 11, nato per realizzare un gioco di scacchi adatto e fruibile dai non vedenti italiani, che devono principalmente ascoltare per giocare.
 Tuttavia si è introdotta anche una grafica riproducente la scacchiera, e i pezzi, in modo che i familiari e gli amici possono giocare col non vedente.
 In sostanza Scacchi-it è inclusivo.
