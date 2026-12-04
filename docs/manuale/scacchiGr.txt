@@ -466,7 +466,7 @@ Nel caso di nostri problemi, il computer potrebbe evidenziare delle cose a cui n
 ROTN
 La ROTN che esamineremo di seguito è importante perchè su Internet e sui libri le partite o i problemi mostrano solo diagrammi (immagini), che un non vedente non può utilizzare. La RoT Notation descrive, più efficacemente di una FEN Notation,  lo scopo della posizione, come sono dislocati tutti i pezzi, il punto di vista da cui mettersi, chi muove e il numero di mossa da cui partire. 
 Essa è una estensione della notazione algebrica per rendere un applicativo di scacchi di tipo open data.
-La paternità è tutelata dal copyright e dalla registrazione su Zenodo.org (CERN)di  di Scacchi-it e della ROTN.
+La paternità è tutelata dal copyright e dalla registrazione su Zenodo.org (CERN) di  Scacchi-it e della ROTN.
 Il nome ROTN  sta per Readable Ordered Text Notation.
 La ROTN è un meccanismo interno della scacchiera, invisibile e discreto, per definire la posizione sulla scacchiera, non sostituendo nessuno standard attuale, ma aiuta a dare conformità by design e fluidità di sintesi vocale agli screen reader.
 La ROTN interviene nelle posizioni da creare e caricare: sospensione partita, caricamento partita sospesa, caricamento problema o puzzle da risolvere, rotazione scacchiera. Scacchi-it, invece, utilizza un sottoinsieme di essa per una efficace tecnica di accessibilità per gli screen reader dicendo con sintesi vocale la casa su cui ci si muove, se è presente un pezzo e quale, se la casa è vuota.
@@ -515,7 +515,7 @@ Invece di compilare a mano un file ROTN potreste usare simpleEditor, che control
 
 Con la ROTN scritta a mano, per i casi ambigui di arrocco, come ad esempio di torre o re mossi in precedenza e poi ritornati nella posizione di origine o altre situazioni ambigue, si segnala l'arrocco non valido in B: o N: nella lista di pezzi: il valore NS (No Short Castle) e/o NL (No Long Castle). I due valori possono essere presenti uno solo, o entrambi separati da ';'. 
 
-Per la FEN, tradotta in ROTN da incollaFENlo stato degli arrocchi viene riportato con NS e/o NL, se necessari.
+Per la FEN, automaticamente tradotta in ROTN da incollaFEN lo stato degli arrocchi viene riportato con NS e/o NL. 
 
 Il programma Scacchi-it usa solo le lettere dei pezzi in italiano, ma la rot notation può essere generalizzata e usare anche le lettere inglesi dei pezzi. e al posto del descrittore italiano B: il corrispondente inglese W: e analogamente per il descrittore italiano N: sostituito con quello inglese B:.
 Dopo la lettera iniziale vi è la casella che indica dove va posizionato il pezzo.
