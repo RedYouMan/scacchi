@@ -330,6 +330,12 @@ Ora esaminiamo i controls che si attivano con Alt seguito da lettera:
 - AltT per switchare l'orologio all'avversario dopo aver mosso
 - AltP per chiedere la Patta a cui si può rispondere Alt1 per accettare o Alt2 per rifiutare
 
+Per ricordare mnemonicamente:
+O per orologio
+U per upgrade del pedone
+P per richiesta patta
+T per switchare il tempo
+
 Come fare l'arrocco
 Basta selezionare il re e muoverlo di due case. Ad esempio per un arrocco corto del bianco, il re da e1 si sposta in g1, mentre per un arrocco lungo bianco il re si sposta da e1 a c1. Il programma automaticamente sposta, poi, la torre relativa. 
 
@@ -646,10 +652,14 @@ Se lo fai con la FEN:
 -devi partire da sopra come nero, da sinistra a destra scendendo, contare tutte le caselle vuote e segnarle come numero, mettere il pezzo dove serve col carattere inglese, mettere gli slash dentro la stringa e mai ad inizio o alla fine, occorre stare attenti di non mettere sotto scacco un re o in stallo a meno che non sia quello il caso, controllare di aver messo il numero giusto di pezzi del bianco e del nero, chi ha il tratto, gli arrocchi, l'enpassant, il numero relativo alle 50 mosse, il numero di mossa 
 - quando hai finito occorre un programma di validazione della stringa: ad occhio non si vedono gli errori.
 - basta un errore e occorre rivedere l'intera stringa
-- una AI con LLM è predittiva potrebbe facilmente errare in uno diquesti passaggi: potrebbe mettere un pezzo in più o in meno, mettere un re sotto scacco etc. E per essere sicuri serve una validazione esterna, nonostante che la FEN abbia delle regole 
+- una AI con LLM è predittiva ,non fa calcoli, e potrebbe facilmente errare in uno diquesti passaggi: potrebbe mettere un pezzo in più o in meno, mettere un re sotto scacco etc. E per essere sicuri serve una validazione esterna, nonostante che la FEN abbia delle regole 
 
 La ROTN ha descrittori fissi ed è più semplice e naturale a scriverla sia da umano , da simpleEditor e da AI. Gli errori sono visibili a occhio e la velocità di scrittura è nettamente superiore per tutti e tre casi.
 è un elenco d quello che hai in quel momento e la validazione può farla direttamente il programma di scacchi mentre la carica.
+
+Differenza della sospensione
+La FEN fu ideata per la sospensione e ripresa della partita, sia per i computer che per gli umani: Gli umani alla ripresa dovevano leggere la FEN e posizionare i pezzi sulla scacchiera.
+Con Scacchi-it è tutto digitale: si sospende la partita con CtrlS, si da un nome al file di sospensione, unica cosa da ricordare. Alla ripresa con CtrlR si inserisce il nome del file da caricare.
 
 Perchè Scacchi-it e la ROTN
 Qua sottolineamo la validità di Scacchi-it e della ROTN in termini di didattica, scopo primario di questi strumenti. Nella fascia di età 6-13 anni è fondamentale appassionare i bambini e ragazzi favorendo basso carico cognitivo, divertimento e molto gioco. La FEN e pgn sono standard che possono essere imparati in 10 minuti successivamente, senza provocare abbandoni prematuri. 
@@ -1275,7 +1285,7 @@ L'applicativo Scacchi-it presentato coglie vari aspetti importanti:
 - strumento di analisi: Utile ai docenti per proiettare o dimostrare soluzioni di problemi e varianti di apertura.
 - permette il Supporto dimostrativo: Ideale per lezioni frontali e laboratori scolastici.
 - permette il supporto per creazione offline di Database testuali didattici
-- permette il gioco contro una scacchiera tattile di Elettronica open source low cost
+
 
 Ricorda: L'accessibilità e la sicurezza, in ogni settore e genere, non sono un'opzione ma un diritto. Per cui vanno affrontati già in fase di progettazione.
 Alla prossima
