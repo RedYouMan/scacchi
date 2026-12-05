@@ -13,7 +13,7 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Versione del Manuale: 4
+Versione del Manuale: 5
 Stato del progetto: terminate tutte le funzionalità necessarie al 15 novembre 2026.
 
 Scelta file di testo per il manuale
@@ -21,9 +21,8 @@ Si è scelto di usare un file di testo, al posto di un professionale manuale in 
 Questo per il semplice motivo che un file di testo è il più accessibile possibile per un non vedente su browser con un screen reader. 
 
 Versione software disponibile 
-Sul sito è stata pubblicata la versione runtime 15.0 di Scacchi-it, che include anche tutti i plugin e da considerarsi la main stream stabile e non verrà aggiornata ulteriormente a meno di segnalazioni della Community.
+Sul sito è pubblicata la versione runtime 15.0 di Scacchi-it, che include anche tutti i plugin e da considerarsi la main stream stabile.
 
-I cambiamenti sono tracciati nel file changelog e sono frutto delle segnalazioni della Community.
 Per verificare la vostra versione ascoltate quando parte il programma oppure digitate CtrlH.
 
 Open Source
