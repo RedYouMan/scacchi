@@ -13,7 +13,7 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Versione del Manuale: 3
+Versione del Manuale: 4
 Stato del progetto: terminate tutte le funzionalità necessarie al 15 novembre 2026.
 
 Scelta file di testo per il manuale
@@ -21,33 +21,10 @@ Si è scelto di usare un file di testo, al posto di un professionale manuale in 
 Questo per il semplice motivo che un file di testo è il più accessibile possibile per un non vedente su browser con un screen reader. 
 
 Versione software disponibile 
-Questo paragrafo del Manuale segnalerà sempre la presenza di eventuali nuove versioni migliorative.
-
 Sul sito è stata pubblicata la versione runtime 15.0 di Scacchi-it, che include anche tutti i plugin e da considerarsi la main stream stabile e non verrà aggiornata ulteriormente a meno di segnalazioni della Community.
 
 I cambiamenti sono tracciati nel file changelog e sono frutto delle segnalazioni della Community.
-
 Per verificare la vostra versione ascoltate quando parte il programma oppure digitate CtrlH.
-
-Fate sempre F5 sul browser per assicurarvi che vi faccia vedere l'ultima versione del presente file.
-
-** Novità   **
-
-Le novità sono:
-- Scacchi-it-Net  e analisiMosseSospette (sperimentale) sono già presenti come eseguibili e file di configurazione dalla 14.3, leggi i paragrafi "Comunicazione online" e "Verifica che il giocatore non abbia avuto aiuti da una AI esterna"  
-Da notare che i coach quando si gioca online non sono attivabili e nemmeno stockfish.
-
-- CoachGame fornisce il report.txt che è l'analisi di una partita.
-Se copiate il contenuto di report.txt e lo incollate a Gemini o Chat GPT o a META-AI
-e gli chiedete perchè avete perso la partita, vi spiegherà tutto in italiano e con analisi scacchistica.
-
-Viene fornito anche un Metodo per trasformare da soli un audio di partita in pgn
-https://github.com/RedYouMan/redyouman.github.io/raw/main/_posts/tutorials/audio-in-pgn.txt
-o anche dalla pagina https://redyouman.github.io/blog/2026/04/18/tuttoscacchi.html
-
-Inoltre per inviare le email viene fornito unmanualetto per come configurare il client di posta in modo semplificato con Mozilla Thunderbird
-https://github.com/RedYouMan/redyouman.github.io/raw/main/_posts/tutorials/client-di-posta-thunderbird.txt
-oppure vedi https://redyouman.github.io/blog/2026/04/18/tuttoscacchi.html
 
 Open Source
 Il progetto è open source dal 27 agosto 2026 e potete consultare i sorgenti al repository:
@@ -1265,7 +1242,23 @@ Le informazioni sono a cura del compilatore, senza controllo.
 Alla fine, se proprio volete vedere se tutto è ok, potreste spostare il file momentaneamente in cartella pgn_data e aprire l'Openings Trainer e vedere se carica il file. Ovviamente essendo l'Openings Trainer dedicato alle aperture, si fermerà al massimo alla decima mossa.
 
 Fate attenzione che se in cartella elenco esiste già il file pgn di quel giocatore, le informazioni dei nuovi txt si accoderanno alle precedenti, cosa utile se volete mettere insieme tutte le vostre partite.
-  
+
+Novità   
+- Scacchi-it-Net  e analisiMosseSospette (sperimentale) sono già presenti come eseguibili e file di configurazione dalla 14.3, leggi i paragrafi "Comunicazione online" e "Verifica che il giocatore non abbia avuto aiuti da una AI esterna"  
+Da notare che i coach quando si gioca online non sono attivabili e nemmeno stockfish.
+
+- CoachGame fornisce il report.txt che è l'analisi di una partita.
+Se copiate il contenuto di report.txt e lo incollate a Gemini o Chat GPT o a META-AI
+e gli chiedete perchè avete perso la partita, vi spiegherà tutto in italiano e con analisi scacchistica.
+
+Viene fornito anche un Metodo per trasformare da soli un audio di partita in pgn
+https://github.com/RedYouMan/redyouman.github.io/raw/main/_posts/tutorials/audio-in-pgn.txt
+o anche dalla pagina https://redyouman.github.io/blog/2026/04/18/tuttoscacchi.html
+
+Inoltre per inviare le email viene fornito unmanualetto per come configurare il client di posta in modo semplificato con Mozilla Thunderbird
+https://github.com/RedYouMan/redyouman.github.io/raw/main/_posts/tutorials/client-di-posta-thunderbird.txt
+oppure vedi https://redyouman.github.io/blog/2026/04/18/tuttoscacchi.html
+
 Segnalazioni
 Per dubbi scrivete a:
 rosturco.na@gmail.com 
