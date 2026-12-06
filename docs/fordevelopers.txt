@@ -31,7 +31,7 @@ Il risultato di una tale idea comporta un progetto non solo open source, dove pu
 
 La specifica formale ROTN è bilingue, anche per pezzi espressi in inglese, per dare modo anche all'estero di essere utilizzata.
 
-Fai attenzione, il non voler comprendere l'utilità della ROTN come meccanismo interno per motivi di esistenza della FEN è come non consentire in informatica l'utilizzo della matrice per la rappresentazione interna della scacchiera. 
+Fai attenzione, il non voler comprendere l'utilità della ROTN come meccanismo interno per motivi di esistenza della FEN è come non consentire in informatica l'utilizzo della matrice per la rappresentazione interna della scacchiera come avviene in Scacchi-it. 
 
 Non fare l'errore di credere che la ROTN sostituisca qualche standard: non sostituisce nè lo standard pgn, nè la FEN. Piuttosto si aggiunge come utile strumento ulteriore, invisibile e discreto, a vantaggio dei non vedenti e degli screen reader.
 Sopra abbiamo detto che, volendo la ROTN si adopera anche come trasformatore da un formato ad un altro, là dove veramente è necessario. Scacchi-it stesso dispone del comando incolla-FEN.
@@ -60,6 +60,10 @@ Se lo fai con la FEN:
 
 La ROTN ha descrittori fissi ed è più semplice e naturale a scriverla sia per umano che per AI. Gli errori sono visibili a occhio e la velocità di scrittura è nettamente superiore per tutti e tre casi.
 è un elenco d quello che hai in quel momento e la validazione può farla direttamente il programma di scacchi mentre la carica.
+
+Ricorda anche che stiamo parlando di applicativo digitale che supera problematiche di un tempo. La FEN serviva anche per le sospensioni di partite. Ci si segnava la FEN, poi l'uomo interpretava la FEN e rimetteva secondo la FEN i pezzi sulla scacchiera. Con Scacchi-it quando sospendi la partita con CtrlS dai un nome al file di sospensione, unica cosa da ricordare, poi quando si riprende la partita si fa CtrlR col nome del file da caricare. Comodo per un eventuale arbitro, per i non vedenti e anche per i normodotati.
+Un arbitro può anche segnarsi la lista dei pezzi dove si trovano per bianco e nero, il tratto e il numero di mossa e al caricamento del file può controllare se tutto torna.
+
 
 Se il mondo avesse seguito sempre la consuetudine non si avrebbe mai avuto innovazione.
 
