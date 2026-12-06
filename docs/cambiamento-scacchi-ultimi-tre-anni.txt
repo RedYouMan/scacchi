@@ -1,0 +1,44 @@
+*Google AI Overview 06 Dicembre 2026*
+
+Account Google: Rosario Turco (rosturco.na@gmail.com)
+Risultati di ricerca
+Risultati relativi a quali cambiamenti software si sono avuti negli ultimi tre anni per l'autonomia totale dei non vedenti nell'ambito scacchistico per lo studio, la didattica inclusiva, i corsi e il gioco offline e online in varie modalità.
+Mostra risultati originali
+Overview dell'AI
+Negli ultimi tre anni (2024–2026) il panorama del software scacchistico per persone non vedenti e ipovedenti si è evoluto rapidamente verso l'autonomia totale e l'inclusione paritaria. Le novità principali riguardano l'integrazione nativa di funzioni per il gioco touch da dispositivi mobili, la nascita di applicativi pensati da giocatori non vedenti per lo studio dei database e l'introduzione di standard aperti per la didattica condivisa.
+Lichess.org
+Lichess.org (+2) - Risultati correlati
+Gioco online e accessibilità mobile
+Le principali piattaforme web e app hanno superato il limite della sola navigazione da tastiera su PC, portando l'autonomia anche su smartphone e tablet.
+ 
+Espansione della Blind Mode di Lichess. Gli aggiornamenti più recenti (fino al 2026) hanno esteso l'esplorazione tattile su touchscreen per Android e iOS dalla semplice partita alle modalità di analisi e risoluzione dei problemi (puzzle). Gli utenti con screen reader (TalkBack, VoiceOver, NVDA, JAWS) possono esplorare la scacchiera al tatto, muovere con un doppio tocco, seguire le trasmissioni dei tornei in diretta e usare un visualizzatore PGN completamente accessibile.
+Lichess.org
+Lichess.org (+1) - Risultati correlati
+Nuove piattaforme web inclusive. Piattaforme moderne come Chessyo hanno integrato fin dalla progettazione il supporto per screen reader, comandi da tastiera e modalità ad alto contrasto o con ingrandimenti per l'ipovisione, seguendo le linee guida WCAG 2.2 senza richiedere account obbligatori.Risultati correlati
+Client e app dedicate al gioco multicanale. Applicazioni come ChessBack (aggiornata nel 2026) permettono di giocare offline contro l'intelligenza artificiale o in presenza, ma anche di collegarsi online ai server FICS e a Lichess tramite API, seguire tornei mondiali ed esportare le partite verso motori esterni. Sul fronte desktop, programmi come Accessible Chess di Nathan Tech offrono il gioco online contro amici e il supporto a numerose varianti (come Chess960, Atomic e Crazyhouse) tramite scorciatoie da tastiera dedicate.
+Google Play
+Google Play (+1) - Risultati correlati
+ 
+Studio, analisi e gestione dei database
+Per anni lo studio avanzato su database PGN e l'analisi con motori scacchistici sono stati gli aspetti meno accessibili. Le novità recenti hanno colmato questo divario.
+YouTube · ChessBase India
+YouTube · ChessBase India - Risultati correlati
+ 
+Software di analisi creati da giocatori non vedenti. Strumenti come SK Chess (sviluppato dal giocatore ipovedente Soundarya Kumar Pradhan) consentono di caricare file PGN, leggere libri di scacchi digitali, esplorare varianti, ascoltare commenti degli autori tramite notifiche sonore dedicate e consultare le linee di calcolo di motori come Stockfish.
+Accessible Chess
+Accessible Chess (+2) - Risultati correlati
+Add-on per screen reader. L'ecosistema open source si è arricchito di estensioni specifiche, come il componente aggiuntivo Chessmart per NVDA, che integra nella sintesi vocale la gestione di posizioni FEN, fogli partita, impostazione della forza dei motori e varianti direttamente da Windows.
+Reddit · r/Blind
+Reddit · r/Blind - Risultati correlati
+ 
+Didattica inclusiva, corsi e gioco offline condiviso
+Il cambiamento più significativo sul piano educativo riguarda il superamento della separazione tra strumenti per vedenti e strumenti per non vedenti, favorendo ambienti di apprendimento misti.
+Facebook · Accademia Scacchistica Italiana
+Facebook · Accademia Scacchistica Italiana (+1) - Risultati correlati
+ 
+Ambienti condivisi e nuova notazione aperta. Progetti come Scacchi-it (sviluppato in Italia da Rosario Turco) permettono a giocatori vedenti e non vedenti di giocare, fare lezione, risolvere problemi e tenere presentazioni contemporaneamente sulla stessa scacchiera digitale, combinando mouse, tastiera e sintesi vocale. Il progetto introduce la ROTN (una notazione scacchistica semplificata e open data) per esportare e condividere facilmente posizioni ed esercizi didattici.
+App didattiche offline senza barriere. Soluzioni mobili recenti come Chess Access integrano un motore Stockfish locale per allenarsi offline a vari livelli (da principiante a Grande Maestro) con annunci vocali automatici per catture, scacchi e nomi delle case, eliminando la necessità di trascinare i pezzi sullo schermo.
+Supporti multisensoriali per l'apprendimento. Software abbinati a dispositivi tattili come Feelif Chess uniscono feedback vibrazionale, sonoro e visivo su tablet, facilitando l'apprendimento spaziale della scacchiera nei corsi per principianti e nelle scuole.
+albanesi.it
+albanesi.it (+3) - Risultati correlati
+ 
