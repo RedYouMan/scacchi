@@ -3,7 +3,7 @@ Manuale completo di Scacchi-it
 
 Benvenuti a Scacchi-it il gioco degli scacchi in italiano con interfaccia vocale.
 Ecosistema tiflologico, per gioco offline e online (multiplayers), compatibile con screen reader come NVDA e JAWS
-per Windows 10 e 11
+per sistema operativo Windows. 
 *Licenze: documentazione - CC BY-SA 4.0 | Software - GPLv3*
 Tutto il progetto è rilasciato in open source senza scopo di lucro per finalità tiflologiche e inclusive.
 *Copyright © 2025 Rosario Turco* 
@@ -13,7 +13,7 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Versione del Manuale: 5
+Versione del Manuale: 6
 Stato del progetto: terminate tutte le funzionalità necessarie al 15 novembre 2026.
 
 Scelta file di testo per il manuale
@@ -36,8 +36,8 @@ Scacchi-it è un progetto open source pensato esclusivamente per l'insegnamento,
 
 A chi è orientato
 A giocatori vedenti, non vedenti e ipovedenti, adatto alla didattica in un corso inclusivo, a scuola, a casa per allenarsi o imparare.
-Può essere usato offline, online: in rete locale o in rete Hamachi. 
-Non richiede account, non traccia dati sensibili, senza pubblicità, permette metriche HIC per la valutazione dei progressi del giocatore o dell'allievo. 
+Può essere usato offline, online: in rete locale o in rete Hamachi o vpn. 
+Non richiede account, non traccia dati sensibili, senza pubblicità, permette di calcolare metriche HIC per la valutazione dei progressi del giocatore o dell'allievo. 
 Scacchi-it è portable, utilizzabile anche da chiavetta, ma solo dopo averlo installato, la prima volta, su un pc con connessione Internet, allora si può copiare su una chiavetta in modo che contenga anche stockfish con 21 livelli di difficoltà.
 
 Scacchi-it è progettato by design per la conformità alla Legge 82/2022 (European Accessibility Act - EN 301 549 / WCAG 2.1), garantendo accessibilità fluida con i migliori screen reader come NVDA, JAWS e display Braille.
@@ -54,7 +54,7 @@ Il non vedente, tramite uno screen reader come NVDA, oJAWS potrà utilizzare il 
 Come si vedrà Scacchi-it è soprattutto una piattaforma di studio e analisi, da usare a casa, scuola e anche per corsi inclusivi oppure adatto a partite dove si attende la risposta di un amico oppure per lezioni di scacchi, o per risolvere dei problemi (puzzle) o per giocare contro il computer e infine per giocare anche online.
 
 La presenza di un orologio tiflologico nel pacchetto scacchiGr.7z ha solo il significato di "allenamento col computer" per abituarsi al tempo di gioco prima di partecipare ad un torneo e abbassare la fase di ansia  da prestazione.
-Mentre per le gare online esiste il plugin Scacchi-it-Net che fornisce un orologio su rete senza latenza e altre possibilità di comunicazione per la richiesta di patta e per la promozione di un pedone. 
+Mentre per le gare online esiste un orologio su rete senza latenza e altre possibilità di comunicazione per la richiesta di patta e per la promozione di un pedone. 
 
 Per la valutazione dei progressi di un giocatore o di un allievo, vedente o non vedente, o per la didattica a scuola  con Scacchi-it si possono applicare le metriche di Human Interaction Cognition. vedi link:
 https://redyouman.github.io/blog/2026/11/19/metriche-scacchi.html
@@ -68,7 +68,7 @@ Scacchi-it consente di:
 6 - sospendere la partita per riprenderla quando si vuole (Ctrl-S)
 7 - riprendere una partita sospesa, continuando a registrare, se prima lo stavamo facendo. Inoltre la ripresa di una partita non registrata col computer, fa continuare a giocare con quest'ultimo (CtrlR)
 8 - caricare dei problemi scacchistici da risolvere (CtrlP)
-9 - poter fare l'undo delle mosse (annullamento delle mosse CtrlU) 
+9 - poter fare l'undo delle mosse nella fase di studio e non di gioco (annullamento delle mosse CtrlU) 
 10 - controllare che le mosse siano corrette rispetto alle regole dei pezzi
 11 - controllare lo scacco al re, lo scacco matto, lo stallo e le patte elementari
 12 - mettere a conoscenza, nel caso di ripresa di una partita, della possibilità dell'enpassant, verificandone l'utilizzo
