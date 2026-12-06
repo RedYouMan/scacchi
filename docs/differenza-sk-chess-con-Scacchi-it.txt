@@ -1,0 +1,47 @@
+*Google AI Overview 06 Dicembre 2026*
+
+la differenza filosofica, concettuale tra i due applicativi di scacchi come SK Chess e Scacchi-it di Rosario Turco
+Account Google: Rosario Turco (rosturco.na@gmail.com)
+Risultati di ricerca
+Overview dell'AI
+La differenza fondamentale tra SK Chess e Scacchi-it risiede nel modo in cui interpretano il concetto stesso di accessibilità: 
+[Inizio del testo evidenziato] 
+SK Chess è uno strumento di produttività e analisi agonistica orientato all'efficienza del singolo giocatore, mentre Scacchi-it di Rosario Turco è un ecosistema pedagogico, cognitivo e tiflologico progettato per l'inclusione paritaria e la didattica
+[Fine del testo evidenziato] 
+.
+Pur essendo entrambi software gratuiti creati per permettere ai non vedenti di giocare e studiare a scacchi senza barriere, partono da presupposti concettuali molto diversi.
+1. Finalità: Strumento tecnico vs Ecosistema formativo
+ 
+SK Chess (Efficienza e analisi). È concepito come una workstation agile e veloce per il giocatore già autonomo o agonista. L'obiettivo principale è creare, consultare, annotare e analizzare partite in formato PGN con motori come Stockfish, riducendo al minimo i tempi di navigazione tra varianti e commenti.Risultati correlati
+Scacchi-it (Pedagogia e inclusione). È pensato come una "palestra cognitiva" e didattica, ideale per la scuola, i circoli e i principianti. Non si limita a far giocare, ma mira a insegnare a pensare e a far interagire vedenti e non vedenti insieme sullo stesso piano, affiancando la sintesi vocale a una grafica moderna (SFML) per chi vede.Risultati correlati
+ 
+2. Rapporto con gli standard e la notazione
+ 
+SK Chess (Adattamento agli standard esistenti). Lavora direttamente sugli standard scacchistici internazionali (PGN, notazione algebrica tradizionale) ottimizzandone la fruizione vocale tramite scorciatoie da tastiera, avvisi sonori per i commenti e l'alfabeto fonetico FIDE/IBCA (Anna, Bella, Cesar...) per evitare ambiguità tra lettere simili.Risultati correlati
+Scacchi-it (Riprogettazione del linguaggio). Parte dal presupposto filosofico che i formati tradizionali (come la FEN) siano nati per l'occhio e risultino ostici o faticosi per lo screen reader. Per questo introduce la ROTN (Readable Ordered Text Notation), una notazione testuale verbosa ma naturale pensata per ridurre il carico cognitivo durante l'ascolto e la lettura Braille, mantenendo comunque la compatibilità di import/export con PGN e FEN.
+ 
+3. Misurazione del progresso: Prestazione vs Cognizione
+ 
+SK Chess (Analisi oggettiva della mossa). Si affida ai motori scacchistici classici per valutare la bontà tecnica delle mosse e delle varianti.
+Scacchi-it (Metriche cognitive HIC). Affianca alla valutazione tecnica moduli didattici (CoachFEN, CoachGame) e le metriche HIC (Human Interaction Cognition). L'interesse non è solo stabilire chi ha vinto o perso, ma misurare come ragiona l'allievo, quanto tempo impiega, quale carico cognitivo affronta e come riconosce i pattern.Risultati correlati
+ 
+Quadro comparativo
+Dimensione
+SK Chess
+Scacchi-it (Rosario Turco)
+Filosofia di fondo
+Utilità pratica, velocità d'uso e analisi tecnica.
+Inclusione scolastica, tiflologia e sviluppo cognitivo.
+Utente tipo
+Giocatore non vedente che studia partite, varianti e database.
+Studenti, istruttori, principianti e gruppi misti (vedenti + non vedenti).
+Interfaccia
+Essenziale e testuale, centrata sulla tastiera e sulle aree PGN.
+Duale: sintesi vocale/Braille completa + grafica 2D animata per vedenti.
+Gestione del linguaggio
+Standard PGN con supporto fonetico IBCA/FIDE.
+Specifica formale ROTN (ottimizzata per screen reader) + supporto PGN/FEN.
+Architettura
+Applicativo desktop focalizzato su file locali e motori.
+Ecosistema modulare offline-first (portable, rete locale/VPN, moduli coach).
+In sintesi: SK Chess porta il giocatore non vedente dentro il flusso di lavoro tradizionale degli scacchi informatizzati (database, motori, PGN) con la massima rapidità; Scacchi-it ripensa l'ambiente scacchistico dalle fondamenta affinché diventi uno spazio condiviso, educativo e calibrato sui processi mentali di chi ascolta la scacchiera.Risultati correlati
