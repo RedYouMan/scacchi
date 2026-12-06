@@ -13,7 +13,7 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Versione del Manuale: 6
+Versione del Manuale: 7
 Stato del progetto: terminate tutte le funzionalità necessarie al 15 novembre 2026.
 
 Scelta file di testo per il manuale
@@ -339,6 +339,13 @@ La registrazione avviene ad ogni semimossa dei giocatori e continua anche se la 
 
 Scelta livello di skill
 Quando si gioca in offline contro il computer (CtrlZ o CtrlA) è possibile scegliere un livello di gioco tra 0 e 20.
+
+Quando si può fare la  sospensione su file e la ripresa partita
+La sospensione e la ripresa partita con file è ammessa nei seguenti casi:
+- giocando offline
+- giocando con stockfish
+
+Non si può fare quando si gioca online.
 
 Nomi dei file
 I nomi dei file vi possono essere chiesti nella modalità offline nell'uso di CtrlS (sospensione), CtrlR (ripresa gioco), CtrlW (registrazione partita), CtrlJ (problema che il computer risolve), CtrlP (problema che dobbiamo risolvere).
