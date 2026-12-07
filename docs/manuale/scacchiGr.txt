@@ -343,7 +343,7 @@ Quando si gioca in offline contro il computer (CtrlZ o CtrlA) è possibile scegl
 Quando si può fare la  sospensione su file e la ripresa partita
 La sospensione e la ripresa partita con file è ammessa nei seguenti casi:
 - giocando offline
-- giocando con stockfish
+- giocando con stockfish quando la mossa è alla persona
 
 Non si può fare quando si gioca online.
 
