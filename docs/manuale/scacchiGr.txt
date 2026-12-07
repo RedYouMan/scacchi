@@ -13,7 +13,7 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Versione del Manuale: 7
+Versione del Manuale: 8
 Stato del progetto: terminate tutte le funzionalità necessarie al 15 novembre 2026.
 
 Scelta file di testo per il manuale
@@ -819,7 +819,7 @@ Il colore che il computer deve usare, ovviamente, è quello del giocatore succes
 
 Questa è, ad esempio,  la prima variante che vogliamo provare della difesa Francese
 
-Sospendiamo la partita, sia senza che  col computer e salviamo come difFrancese<numero> e il file mettiamolo in openingsbook, da usare con CtrlR successivamente senza rifare tutte le mosse. Questo procedimento possiamo usarlo per aggiungere anche altre varianti della difesa Francese, in base ad esempio a quello che gioca il computer. 
+Sospendiamo la partita, sia senza che  col computer e salviamo come difFrancese<numero> e il file mettiamolo, momentaneamente, in openingsbook, da usare con CtrlR, successivamente ponendolo in cartella sospensioni, senza rifare tutte le mosse. Questo procedimento possiamo usarlo per aggiungere anche altre varianti della difesa Francese, in base ad esempio a quello che gioca il computer. 
 
 Esiste un secondo metodo legato all'Openings Trainer che vediamo tra poco.
 
