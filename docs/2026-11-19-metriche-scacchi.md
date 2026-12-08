@@ -32,6 +32,16 @@ Ogni metrica qui sotto è descritta allo stesso modo: nome, cosa misura, da dove
 
 Le metriche che richiedono l'online, si suggerisce di farle in rete locale, dove il pc dell'insegnante farà da server hardware e disporrà del software Scacchi-it. L'insegnante metterà attivo serverScacchi producendo il file server.log e potrà fare le analisi richieste dalle metriche.
 
+_NOTA per gli istruttori_
+
+Non è necessario usare tutte le 20 metriche. Un istruttore può scegliere quell'insieme minimo di metriche che più si addice, in quel momento, a quell'allievo.
+
+L'obiettivo è verificare, a partire da quanto somministrato come conoscenza didattica, quanto è rimasto come preparazione all'allievo, sia in condizioni di calma sia in condizione di stress in partita.
+
+In altre parole: a lezione l'allievo beve un bicchiere di conoscenza. In partita vediamo quanto di quel bicchiere gli è rimasto davvero, anche quando il tempo scende e arriva la pressione.
+
+Se una metrica non vi aiuta a capire questo, lasciatela stare. Cambiate metrica quando cambia l'allievo.
+
 ## Le metriche
 
 - Numero metrica: 1
