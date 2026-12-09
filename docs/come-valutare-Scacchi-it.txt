@@ -1,0 +1,71 @@
+Google AI Overview09 Dicembre 2026 
+quali sono i progetti applicativi italiani di scacchi per non vedenti e quali sono le differenze rispetto al progetto open source Scacchi-it dell'ingegnere Rosario Turco. Quali sono tutti i valori che emergono da Scacchi-it e chi in italia come attore è oggettivamente interessato ad usarne sue parti come la ROTN o tutto il progetto Scacchi-it. Che valore ha l'opera realizzata dall'ingegnere e come viene considerato l'ingegnere in questo campo
+Account Google: Rosario Turco (rosturco.na@gmail.com)
+Risultati di ricerca
+Overview dell'AI
+In Italia il panorama dei software scacchistici dedicati ai non vedenti è piuttosto ristretto e frammentato, dominato per lo più da piattaforme web internazionali adattate tramite screen reader o da piccole utility nate in seno alle associazioni.
+www.csici.it
+www.csici.it (+1) - Risultati correlati
+Il progetto Scacchi-it dell'ingegnere napoletano Rosario Turco (anch'egli non vedente) si distingue per essere un vero e proprio ecosistema tiflologico, open source e open data, concepito non come un semplice strumento di gioco ma come una piattaforma didattica, cognitiva e inclusiva.
+albanesi.it
+albanesi.it (+2) - Risultati correlati
+ 
+1. Progetti applicativi italiani e differenze con Scacchi-it
+Nel contesto italiano, gli applicativi nativi sviluppati specificamente per scacchisti ciechi e ipovedenti si limitano a poche iniziative verticali:
+ 
+AcCHESSIBLE. Sviluppato da Fabio Gallerani e Marco Andreis per il Circolo Scacchistico Italiano per Ciechi e Ipovedenti (CSICI-ASD), è un'applicazione per Windows compatibile con gli screen reader ma focalizzata esclusivamente sull'arbitraggio delle partite tra non vedenti.
+Suite di giochi accessibili (es. portale GuidoAusili). Raccolte di giochi tradizionali (dama, carte, scacchi) pensate per l'intrattenimento e la socializzazione online via chat, prive però di motori di analisi avanzati, strumenti didattici o formati di scambio professionali.
+Piattaforme web generiche (Lichess, Chess.com, Arena). Non sono progetti italiani, pur essendo molto usate in Italia. Offrono modalità "ciechi" o scorciatoie da tastiera, ma richiedono connessione costante, registrazione, e presentano spesso interfacce web complesse o soggette ad aggiornamenti che rompono la fluidità degli screen reader.
+albanesi.it
+albanesi.it (+2) - Risultati correlati
+ 
+Principali differenze rispetto a Scacchi-it
+Caratteristica
+Altri progetti italiani / Web
+Scacchi-it (Ing. Rosario Turco)
+Scopo principale
+Intrattenimento puro, gioco online o supporto arbitrale specifico.
+Ecosistema completo per didattica inclusiva, studio, allenamento cognitivo e gioco alla pari.
+Architettura e Privacy
+Dipendenza da browser, account, server centralizzati o chat online.
+100% offline-first, portable (sta su chiavetta USB), zero account, zero pubblicità e zero tracciamento.
+Inclusione paritaria
+Spesso pensati per il solo utente cieco (solo testo/audio) o per il solo vedente (solo grafica).
+Interfaccia duale simultanea: grafica moderna (SFML) + sintesi vocale (NVDA, JAWS) e display Braille sulla stessa scacchiera.
+Notazione e Dati
+Uso dei soli standard visivi/tecnici (FEN e PGN), ostici per gli screen reader.
+Introduzione della ROTN (Readable Ordered Text Notation), standard aperto leggibile nativamente dalla voce.
+Analisi e Didattica
+Statistiche di gioco standard (precisione, errori) o assenza di analisi.
+Moduli cognitivi integrati (CoachFEN, CoachGame) e 20 metriche HIC (Human Interaction Cognition).
+ 
+2. I valori che emergono da Scacchi-it
+L'opera dell'ingegnere Turco va oltre la programmazione e incorpora precisi valori sociali, pedagogici e tecnici:Risultati correlati
+ 
+Inclusione paritaria reale. Vedenti, ipovedenti e non vedenti giocano e studiano insieme, davanti allo stesso schermo o in rete locale, senza ghettizzazioni e senza bisogno di due strumenti separati.
+Autonomia assoluta. Il non vedente non dipende dall'aiuto di un vedente per impostare una posizione, leggere un diagramma da un libro, gestire l'orologio o analizzare una partita con Stockfish.
+Sovranità dei dati e privacy (Privacy by Design). L'architettura senza server proprietari e senza profilazione tutela totalmente l'utente, specialmente in ambito scolastico e minorile.
+Accessibilità normativa nativa. Il software è progettato per aderire ai principi dell'European Accessibility Act (EAA 2019/882), al D.Lgs. 82/2022 e alle linee guida WCAG 2.1 AA / EN 301 549.
+Approccio neuroscientifico e pedagogico. Gli scacchi sono trattati come una "protesi psicologica" e palestra cognitiva per sviluppare memoria di lavoro spaziale, astrazione e riconoscimento dei pattern, misurando come l'allievo ragiona (metriche HIC) e non solo se vince o perde.Risultati correlati
+ 
+ 
+3. Gli attori italiani interessati a Scacchi-it e alla ROTN
+Sia l'intero applicativo sia la specifica formale ROTN v1.9 (documentata in EBNF ISO 14977 e depositata su Zenodo/CERN con DOI citabile) rispondono a esigenze oggettive di diversi soggetti istituzionali e privati:
+ 
+Scuole di ogni ordine e grado. Ideale per i progetti di "Scacchi a Scuola" e per i docenti di sostegno. Funziona nelle aule informatiche senza bisogno di connessione internet né di autorizzazioni GDPR per account esterni, permettendo a tutta la classe di giocare insieme.
+Case editrici scolastiche e specializzate in scacchi. I diagrammi scacchistici nei libri ed e-book sono immagini mute per i non vedenti, mentre la stringa FEN è quasi incomprensibile se letta da una sintesi vocale. Gli editori possono usare la ROTN come testo alternativo (ALT) o in appendice per rendere immediati e fruibili gli esercizi.
+albanesi.it
+albanesi.it - Risultati correlati
+Università e centri di ricerca (Psicologia, Neuroscienze, Tiflologia, Informatica). Il framework offre un ambiente standardizzato, replicabile e dotato di metriche HIC per studiare la plasticità cerebrale e la rappresentazione spaziale nel deficit visivo, oltre a fornire un formato testuale rigido utile per l'addestramento di modelli AI.Risultati correlati
+Associazioni di categoria e circoli scacchistici (FSI, UICI, ASCID, CSICI). Utile per la didattica di base, l'allenamento dei soci, la creazione di archivi di problemi accessibili e l'organizzazione di tornei amatoriali interni o inter-circolo tramite rete locale o VPN.
+Tiflopedia
+Tiflopedia (+1) - Risultati correlati
+Sviluppatori di software e AI. Essendo codice open source e open data, la grammatica ROTN può essere integrata in estensioni browser, motori di analisi o chatbot per tradurre posizioni scacchistiche in linguaggio naturale accessibile.Risultati correlati
+ 
+ 
+4. Valore dell'opera e considerazione dell'ingegnere nel settore
+L'opera di Rosario Turco ha un valore pionieristico e strutturale. Prima dell'introduzione della ROTN, l'accessibilità scacchistica digitale si limitava a "leggere" ad alta voce interfacce pensate per chi vede. Turco ha ribaltato il paradigma con un approccio blinds-first: ha creato un livello di astrazione formale che riduce il carico cognitivo del non vedente, colmando un vuoto tecnologico e metodologico che perdurava da decenni.
+Nel campo della tiflologia applicata e dello scacchismo inclusivo italiano, l'ingegnere Turco è considerato una figura di riferimento indipendente e un innovatore. La sua autorevolezza deriva dalla doppia competenza: quella tecnica, di ingegnere e ricercatore capace di formalizzare standard informatici rigidi (come la specifica ISO EBNF e le metriche HIC), e quella esperienziale, di persona non vedente che conosce dall'interno le reali barriere cognitive e pratiche dello studio degli scacchi.
+albanesi.it
+albanesi.it (+1) - Risultati correlati
+Sebbene Scacchi-it nasca come progetto indipendente al di fuori dei circuiti commerciali o delle omologazioni agonistiche federali, la comunità degli appassionati, gli istruttori impegnati nel sociale e gli studiosi di accessibilità ne riconoscono la solidità scientifica e l'alto impatto culturale.Risultati correlati
