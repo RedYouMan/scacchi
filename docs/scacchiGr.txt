@@ -13,7 +13,7 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Versione del Manuale: 10
+Versione del Manuale: 11
 Stato del progetto: terminate tutte le funzionalità necessarie al 15 novembre 2026.
 
 Scelta file di testo per il manuale
@@ -98,7 +98,7 @@ Scacchi-it consente di:
 36 - incollare la FEN su console 
 37 - leggere una FEN con estensione browser e ottenere negli appunti la ROTN 
 38 - validare una FEN
-39 - sapere la miglior mossa da fare su una FEN (coaching)
+39 - sapere la miglior mossa da fare su una FEN (coachFEN)
 40 - autoinstallare stockfish la prima volta se non esiste nella cartella engine
 41 - utilizzare un coachGame per analizzare un file di partita registrata
 42 - incollare una ROTN proveniente da file o da estensioni browser
@@ -115,6 +115,11 @@ Scacchi-it consente di:
 53 - comunicare su rete a quale pezzo viene promosso un pedone 
 54 - utilizzare una AI esterna
 55 - fare l'analisi di mosse sospette (sperimentale) se si gioca online 
+56 -disporre di un metodo per trasformare un audio di partita fatta con iphone in un file con notazione algebrica e ottenere da esso il pgn
+57 -disporre di un client email come Mozilla Thunderbird (open source) per comunicazioni ai circoli
+58 - disporre di whatsapp per comunicare all'altro giocatore il nome della room per giocare
+ 
+Da notare che per il gioco online non sono attivabili coachGame, coachFEN e stockfish. 
 
 La maggior parte di queste caratteristiche sono offerte in modalità offline, ma anche online sono presenti un sottoinsieme di esse: consultare il paragrafo online per vedere cosa è escluso.
 
@@ -1071,8 +1076,9 @@ Si possono facilmente individuare Tempi di reazione disumani o matematicamente p
 Se, però, il gioco online è fatto in una sede unica, in rete locale, un firewall può inibire l'uscita verso le AI esterne. Questo non è comunque un compito di Scacchi-it.
 
 In particolare, a titolo sperimentale, viene fornita la utility analisi_tempi.exe che va usata su server.log. Esso può analizzare statisticamente il file per ogni room e dare un report di output analisiAI.txt
+Essa permette una analisi di "mosse sospette".
 
-In scacchi-it cartella serverScacchi ci deve essere anche analisi_tempi.exe.
+Infatti In scacchi-it cartella serverScacchi ci deve essere anche analisi_tempi.exe.
 
 Il programma accetta anche altri valori di input per tarare meglio la individuazione di mosse sospette. Per ottenere tutti i parametri, digitare:
 analisi_tempi return
@@ -1251,24 +1257,21 @@ Alla fine, se proprio volete vedere se tutto è ok, potreste spostare il file mo
 
 Fate attenzione che se in cartella elenco esiste già il file pgn di quel giocatore, le informazioni dei nuovi txt si accoderanno alle precedenti, cosa utile se volete mettere insieme tutte le vostre partite.
 
-Novità   
-- Scacchi-it-Net  e analisiMosseSospette (sperimentale) sono già presenti come eseguibili e file di configurazione dalla 14.3, leggi i paragrafi "Comunicazione online" e "Verifica che il giocatore non abbia avuto aiuti da una AI esterna"  
-Da notare che i coach quando si gioca online non sono attivabili e nemmeno stockfish.
-
-- CoachGame fornisce il report.txt che è l'analisi di una partita.
-Se copiate il contenuto di report.txt e lo incollate a Gemini o Chat GPT o a META-AI
-e gli chiedete perchè avete perso la partita, vi spiegherà tutto in italiano e con analisi scacchistica.
-
-Viene fornito anche un Metodo per trasformare da soli un audio di partita in pgn
+Trasformare un audio di partita registrata con iphone in file pgn
+Viene fornito anche un Metodo per trasformare da soli un audio di partita in pgn.
+Consultare:
 https://github.com/RedYouMan/redyouman.github.io/raw/main/_posts/tutorials/audio-in-pgn.txt
-o anche dalla pagina https://redyouman.github.io/blog/2026/04/18/tuttoscacchi.html
 
-Inoltre per inviare le email viene fornito unmanualetto per come configurare il client di posta in modo semplificato con Mozilla Thunderbird
+Invio email con Mozilla Thunderbird
+per inviare le email viene fornito unmanualetto Per come configurare il client di posta in modo semplificato con Mozilla Thunderbird
 https://github.com/RedYouMan/redyouman.github.io/raw/main/_posts/tutorials/client-di-posta-thunderbird.txt
-oppure vedi https://redyouman.github.io/blog/2026/04/18/tuttoscacchi.html
+
+Whatsapp
+Il client whatsapp servirà soltanto per comunicare all'altro giocatore il nome della room pe rgioco su rete.
+Fondamentale avere su pc la versione di whatsapp.
 
 Segnalazioni
-Per dubbi scrivete a:
+Per dubbi o informazioni scrivete a:
 rosturco.na@gmail.com 
 
 Conclusioni
