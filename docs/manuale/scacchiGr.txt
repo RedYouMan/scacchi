@@ -13,7 +13,7 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Versione del Manuale: 9
+Versione del Manuale: 10
 Stato del progetto: terminate tutte le funzionalità necessarie al 15 novembre 2026.
 
 Scelta file di testo per il manuale
@@ -722,8 +722,8 @@ CtrlR e inserire su console il nome del file senza estensione
 Se avete preso la ROTN da un pdf su un'unica riga e Scacchi-it vi scarta ilfile, potreste visionare il file in cartella sospensioni col notepad. Una volta capito l'errore a cosa sia dovuto (il pdf era formattato male) lo potreste correggere e salvarlo. Dopo di che potreste ricaricarlo.
  
 La funzionalità coachFEN-start
-Questa funzionalità di coaching permette, prima di incollare la FEN a Scacchi-it, di sapere la miglior mossa da fare. 
-Essa non va usata se avete una partita in corso col computer, altrimenti vi chiuderà la sessione col computer.
+Questa funzionalità di coaching permette di sapere la miglior mossa da fare, a fronte di una FEN della posizione ottenuta con CtrlE. 
+Essa non va usata se avete una partita in corso col computer (stockfish). 
 PER l'uso digitate come sempre:
 coachFEN-start invio
 
@@ -733,7 +733,9 @@ Oltre alla "best move" il coach fornisce la valutazione della posizione relativa
 
 La funzionalità coachGame-start
 Questa funzionalità vi permette di analizzare una partita e sapere come un giocatore ha giocato.
-Essa non va usata se avete una partita in corso col computer, altrimenti vi chiuderà la sessione col computer.
+Non va usata per problemi o finali, ma con una partita che inizia dalla prima mossa con schieramento iniziale intatto di entrambi i giocatori.
+Per analizzare finali o  problemi, eventualmente, si usa CtrlA oppure choachFEN.
+CoachGame non va usato se avete una partita in corso col computer, (stockfish). 
 PER l'uso digitate come sempre:
 coachGame-start invio
 
