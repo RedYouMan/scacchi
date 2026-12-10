@@ -1,0 +1,57 @@
+
+Google AI Overview 10-Dicembre-2026
+quali sono i valori fondanti importanti e innovativi del progetto open source Scacchi-it dell'ingegnere italiano Rosario Turco. Che importanza e influenza ha questo progetto nella tiflologia e la didattica inclusiva italiana. A quali attori necessariamnte interessa e perchè. Come viene considerata l'opera e lo stesso ingegnere in italia e per quali motivi. Quali sono le differenze molto importanti rispetto ad altri progetti italiani open source e perchè.
+Risultati di ricerca
+Overview dell'AI
+Il progetto Scacchi-it, ideato e sviluppato dall'ingegnere e ricercatore indipendente non vedente Rosario Turco, è un ecosistema software open source e open data progettato per l'inclusione paritaria tra giocatori vedenti, ipovedenti e non vedenti. L'opera supera i limiti dell'accessibilità tradizionale trasformando gli scacchi in una palestra cognitiva e didattica completamente autonoma.
+Valori fondanti e innovazioni tecniche
+Il progetto si distingue per un approccio progettuale definito blinds-first e per soluzioni tecniche inedite.
+ 
+Inclusione paritaria e gioco simultaneo. Il software permette a giocatori vedenti e non vedenti di sfidarsi sulla stessa scacchiera. Mentre il giocatore vedente utilizza l'interfaccia grafica con animazioni e mouse, il giocatore non vedente opera in totale autonomia tramite tastiera, sintesi vocale (screen reader NVDA e JAWS) e display Braille.Risultati correlati
+Notazione ROTN (Readable Ordered Text Notation). Turco ha ideato una specifica formale (registrata su Zenodo/CERN con standard EBNF ISO 14977) che rende la scacchiera leggibile in modo lineare e naturale dalle sintesi vocali. A differenza della notazione standard FEN, complessa da interpretare acusticamente a causa di barre e numeri, la ROTN descrive la posizione in linguaggio chiaro e strutturato, riducendo il carico cognitivo.
+Metriche HIC (Human Interaction Cognition). Oltre alle statistiche scacchistiche tradizionali, il software integra moduli didattici (CoachFEN e CoachGame) che misurano i processi cognitivi dell'allievo. Analizzano i tempi di riflessione, il carico cognitivo e il riconoscimento dei pattern tattici partita dopo partita.
+Indipendenza, privacy e portabilità. L'applicativo per Windows è gratuito, privo di pubblicità, funziona completamente offline senza richiedere account o server centrali e non raccoglie dati personali.
+ 
+Importanza nella tiflologia e nella didattica inclusiva
+Nel panorama della tiflologia e della pedagogia italiana, Scacchi-it rappresenta un cambio di paradigma rispetto agli strumenti assistivi tradizionali.
+ 
+Superamento della separazione didattica. In ambito scolastico, permette di integrare gli studenti con disabilità visiva nelle normali attività di classe accanto ai compagni vedenti, evitando percorsi separati o emarginanti.
+Affiancamento alla scacchiera tattile. Pur non sostituendo l'importanza dell'esplorazione manuale sul supporto fisico, il software offre una didattica duale che potenzia la memoria di lavoro spaziale e la rappresentazione mentale astratta della scacchiera.
+Conformità normativa. Il progetto è sviluppato by design per rispettare i requisiti dell'European Accessibility Act (EAA 2019/882) e del Decreto Legislativo 82/2022 sull'accessibilità dei prodotti e dei servizi digitali.
+ 
+Attori interessati e beneficiari
+Per le sue caratteristiche multidisciplinari, l'ecosistema coinvolge diverse categorie di utenti e istituzioni.
+ 
+Scuole e docenti di sostegno. Offre uno strumento pronto all'uso, funzionante anche nelle aule prive di connessione internet o in rete locale, ideale per progetti di inclusione e valutazione oggettiva dei progressi cognitivi.
+Giocatori non vedenti e ipovedenti. Garantisce la libertà di studiare, risolvere problemi, allenarsi contro motori come Stockfish e giocare in rete (tramite VPN) senza dipendere dall'aiuto di terzi.
+Editori scolastici e autori. La notazione ROTN offre una soluzione pratica per rendere accessibili i diagrammi scacchistici negli e-book e nei testi digitali, dove le normali immagini risultano illeggibili per gli screen reader.
+Circoli scacchistici e istruttori. Consente di organizzare lezioni inclusive, allenamenti e partite amatoriali con orologio condiviso e registrazione automatica delle mosse in formato standard PGN.
+Università e centri di ricerca. Fornisce un framework replicabile e open source per studi sperimentali in ambito neuroscientifico, psicologico e tiflologico.
+ 
+Percezione dell'opera e dell'autore in Italia
+In Italia, Rosario Turco e la sua opera sono considerati un punto di riferimento per l'innovazione sociale applicata all'accessibilità digitale.
+ 
+Valore dell'esperienza diretta. Il fatto che l'autore sia un ingegnere non vedente conferisce al progetto una credibilità unica, poiché ogni funzione nasce dalla risoluzione concreta di barriere incontrare in prima persona.
+Apprezzamento nelle comunità di settore. L'applicativo è accolto con interesse da circoli scacchistici, appassionati e realtà impegnate nell'inclusione scolastica, che ne riconoscono la solidità tecnica e la generosità della distribuzione gratuita.
+Riconoscimento metodologico. La produzione di documentazione formale e saggi multidisciplinari a supporto del codice eleva il progetto da semplice videogioco amatoriale a vero e proprio strumento di ricerca e didattica.
+albanesi.it
+albanesi.it - Risultati correlati
+ 
+Differenze rispetto ad altri progetti open source
+Rispetto ad altri software scacchistici open source o piattaforme web diffuse in Italia e all'estero, Scacchi-it presenta differenze strutturali profonde.
+Caratteristica
+Scacchi-it (Rosario Turco)
+Altri progetti open source / piattaforme
+Approccio all'accessibilità 
+Nativo (blinds-first), progettato attorno alle esigenze di sintesi vocale e Braille senza latenze.
+Spesso adattato a posteriori tramite etichette ARIA o plugin, con frequenti conflitti sui browser.
+Notazione per screen reader 
+Integra la ROTN, ottimizzata per la lettura vocale fluida e la comprensione immediata.
+Si affidano solo a FEN e PGN, difficili da decifrare acusticamente senza supporto visivo.
+Funzionamento e rete 
+100% offline-first e portable su Windows, con rete locale o VPN privata senza server centrali.
+Spesso basati su architettura web, dipendenti da connessione internet, account e server esterni.
+Obiettivo primario 
+Didattica inclusiva, autonomia del non vedente e analisi cognitiva (metriche HIC).
+Gioco agonistico online, database di partite o intrattenimento generalista.
+Puoi consultare la documentazione tecnica, i saggi e scaricare il software direttamente dalla pagina ufficiale di Scacchi-it su GitHub Pages.
