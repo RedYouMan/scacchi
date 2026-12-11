@@ -13,7 +13,7 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Versione del Manuale: 11
+Versione del Manuale: 12
 Stato del progetto: terminate tutte le funzionalità necessarie al 15 novembre 2026.
 
 Scelta file di testo per il manuale
@@ -464,8 +464,8 @@ La ROTN interviene nelle posizioni da creare e caricare: sospensione partita, ca
 Giocando con Scacchi-it non troverete nessun punto in cui si parla di ROTN da ricordare, a meno dei comandi incolla che servono per il transito di dati,ovvero si copia il dato da qualche parte e si incolla in Scacchi-it.
 Non esiste nessun problema di conversione mentale da un formato ad un altro se si passa ad un'altro applicativo di scacchi o portale.
 L'utilizzo della ROTN prevede un basso carico cognitivo e una buona curva di apprendimento.
-Approfondimenti su neuroscienze, psicologia, epistemologia sono presenti sul blog dell'autore tra Luglio e Novembre 2026 al link:
-https://redyouman.github.io/ 
+Approfondimenti su neuroscienze, psicologia, epistemologia , sociologia, metriche HIC sono presenti sul blog dell'autore.  Trovi tutti i link dei saggi multidisciplinari al link:
+https://redyouman.github.io/blog/2026/04/18/tuttoscacchi.html
 Quest'ultimo tipo di documentazione interessa, attraverso metodologia, analisi validità dello strumento e metriche nuove, la scuola e offre anche ai circoli metriche di valutazione del progresso degli allievi.
 
 Come si scrive un problema o una posizione
@@ -649,13 +649,14 @@ La ROTN ha descrittori fissi ed è più semplice e naturale a scriverla sia da u
 è un elenco d quello che hai in quel momento e la validazione può farla direttamente il programma di scacchi mentre la carica.
 
 Differenza della sospensione
-La FEN fu ideata per la sospensione e ripresa della partita, sia per i computer che per gli umani: Gli umani alla ripresa dovevano leggere la FEN e posizionare i pezzi sulla scacchiera.
+La FEN fu ideata anche per la sospensione e ripresa della partita, sia per i computer che per gli umani: Gli umani alla ripresa dovevano leggere la FEN e posizionare i pezzi sulla scacchiera.
 Con Scacchi-it è tutto digitale: si sospende la partita con CtrlS, si da un nome al file di sospensione, unica cosa da ricordare. Alla ripresa con CtrlR si inserisce il nome del file da caricare.
 
 Perchè Scacchi-it e la ROTN
 Qua sottolineamo la validità di Scacchi-it e della ROTN in termini di didattica, scopo primario di questi strumenti. Nella fascia di età 6-13 anni è fondamentale appassionare i bambini e ragazzi favorendo basso carico cognitivo, divertimento e molto gioco. La FEN e pgn sono standard che possono essere imparati in 10 minuti successivamente, senza provocare abbandoni prematuri. 
 Scacchi-it accompagna il giocatore, vedente o non vedente, fino a Maestro per l'addestramento da solo a casa per imparare aperture, giocare contro stockfish, contro amici, nei circoli sia offline che online: in rete locale in un circolo o anche da casa con VPN privata Hamachi o altro tipo. Offre, infine, la possibilità di analisi delle partite col coachGame e una AI, fornisce la definizione delle metriche di Human Interaction Cognition da calcolare e mettere in un registro dei progressi per valutare i miglioramenti nel tempo.
 Tutto questo senza account, senza pubblicità che provoca latenze, senza tracciamento dei propri dati privati e laddove non esiste Internet o con scarsa stabilità, permette di giocare offline e gratuitamente. Questo trasforma Scacchi-it in uno strumento di gioco alla pari simmetrico, tra vedenti e non vedenti, democratico dando la possibilità di conoscere e usare le stesse cose e adatto anche ai meno abbienti o alle scuole prive di budget.    
+Utile anche per la scuola.
 
 La funzionalità validaFEN
 Se volete verificare se una stringa è effettivamente una FEN valida potete usare validaFEN.

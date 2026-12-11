@@ -59,11 +59,11 @@ Se lo fai con la FEN:
 La ROTN ha descrittori fissi ed è più semplice e naturale a scriverla sia per umano che per AI. Gli errori sono visibili a occhio e la velocità di scrittura è nettamente superiore per tutti e tre casi.
 è un elenco d quello che hai in quel momento e la validazione può farla direttamente il programma di scacchi mentre la carica.
 
-Ricorda anche che stiamo parlando di applicativo digitale che supera problematiche di un tempo. La FEN serviva anche per le sospensioni di partite. Ci si segnava la FEN, poi l'uomo interpretava la FEN e rimetteva secondo la FEN i pezzi sulla scacchiera. Con Scacchi-it quando sospendi la partita con CtrlS dai un nome al file di sospensione, unica cosa da ricordare, poi quando si riprende la partita si fa CtrlR col nome del file da caricare. Comodo per un eventuale arbitro, per i non vedenti e anche per i normodotati.
-Un arbitro può anche segnarsi la lista dei pezzi dove si trovano per bianco e nero, il tratto e il numero di mossa e al caricamento del file può controllare se tutto torna.
+Ricorda anche che stiamo parlando di applicativo digitale che supera problematiche di un tempo. La FEN serviva anche per le sospensioni di partite. Ci si segnava la FEN, poi l'uomo, alla ripresa della partita, interpretava la FEN e rimetteva secondo la FEN i pezzi sulla scacchiera. Con Scacchi-it quando sospendi la partita con CtrlS dai un nome al file di sospensione, unica cosa da ricordare, poi quando si riprende la partita si fa CtrlR col nome del file da caricare. Comodo per un eventuale arbitro, per i non vedenti e anche per i normodotati.
 
 Se il mondo avesse seguito sempre la consuetudine non si avrebbe mai avuto innovazione.
 
+Blind-firste offline-first
 Il mio tentativo è stato di ribaltare il paradigma seguito finora. Prima era l'uomo che si doveva adattare a strumenti, regolamenti e burocrazia. Oggi ho messo al centro l'uomo, vedente e non vedente, e adattato gli strumenti a esso. Spero che ciò avvenga per necessità anche sui restanti fronti.
 Questo ribaltamento di paradigma coinvolge, vantaggiosamente e contemporaneamente, gioco, didattica alla pari, editoria e autonomia e integrazione dei non vedenti, creando democrazia culturale e apertura ai meno abbienti.
 
@@ -81,7 +81,7 @@ Immagina se alle scuole elementari ci avessero insegnato una lettura e una scrit
 Scacchi-it è, esso stesso, la testimonianza pratica della utilità, semplicità, chiarezza e rapidità con cui si può lavorare con la ROTN per il gioco, lo studio, la didattica,  la inclusione e completa autonomia dei non vedenti, che possono apprendere le stesse cose dei normodotati nella stessa classe di corso.
 
 Scacchi-it riduce il carico cognitivo, anche e soprattutto nella didattica: fen e pgn usati da esso, sono sotto-cofano. Per guidare un auto non è necessario sedersi dentro al motore.
-
+ 
 Questo semplifica e avvicina rapidamente alla qualità del gioco, evidenziando subito le capacità dell'individuo di esprimere la sua forza intellettuale e divertendosi.
 
 Il principio per abbassare il carico cognitivo è che l'utente deve giocare e non conoscere i formati, competenza solo degli sviluppatori. Il che è realizzabile scalando i formati sotto cofano, ovvero di un livello logico.
