@@ -13,7 +13,7 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Versione del Manuale: 12
+Versione del Manuale: 13
 Stato del progetto: terminate tutte le funzionalità necessarie al 15 novembre 2026.
 
 Scelta file di testo per il manuale
@@ -118,8 +118,8 @@ Scacchi-it consente di:
 56 -disporre di un metodo per trasformare un audio di partita fatta con iphone in un file con notazione algebrica e ottenere da esso il pgn
 57 -disporre di un client email come Mozilla Thunderbird (open source) per comunicazioni ai circoli
 58 - disporre di whatsapp per comunicare all'altro giocatore il nome della room per giocare
- 
-Da notare che per il gioco online non sono attivabili coachGame, coachFEN e stockfish. 
+ 59 disabilitare anche stockfish su online per evitare uso a mano con comandi uci Vedi paragrafo relativo.
+60 su online sono disabilitati sia coachFEN che coachGame
 
 La maggior parte di queste caratteristiche sono offerte in modalità offline, ma anche online sono presenti un sottoinsieme di esse: consultare il paragrafo online per vedere cosa è escluso.
 
@@ -1270,6 +1270,16 @@ https://github.com/RedYouMan/redyouman.github.io/raw/main/_posts/tutorials/clien
 Whatsapp
 Il client whatsapp servirà soltanto per comunicare all'altro giocatore il nome della room pe rgioco su rete.
 Fondamentale avere su pc la versione di whatsapp.
+
+disabilitare anche stockfish su online per evitare uso a mano con comandi uci 
+Da notare che per il gioco online già non sono attivabili coachGame e coachFEN.
+ Se si vuole essere sicuri che stockfish non possa essere usato dalla sua console con comandi a mano uci durante l'online, il procedimento è quello proposto di seguito.
+Dopo aver avviato sui due pc Scacchi-it, superando l'installer, si arriva alla scacchiera e NON fate ancora CtrlI. Su entrambi i pc 
+si va sotto la cartella engine di entrambi i pc e si fa uno zip della cartella stockfish.
+Si sposta lo zip su una chiavetta o un hard disk esterno.
+In entrambi i pc nella cartella engine si cancella la cartella stockfish e il suo contenuto.
+Ora si può giocare online facendo CtrlI.
+Dopo la partita online si può portare lo zip in cartella engine di entrambi i pc e unzipparlo in modo di disporre di nuovo della cartella stockfish e il suo contenuto.
 
 Segnalazioni
 Per dubbi o informazioni scrivete a:
