@@ -56,16 +56,18 @@ Se lo fai con la FEN:
 -devi partire da sopra come nero, da sinistra a destra scendendo, contare tutte le caselle vuote e segnarle come numero, mettere il pezzo dove serve col carattere inglese, mettere gli slash dentro la stringa e mai ad inizio o alla fine, occorre stare attenti di non mettere sotto scacco un re o in stallo a meno che non sia quello il caso, controllare di aver messo il numero giusto di pezzi del bianco e del nero, chi ha il tratto, gli arrocchi, l'enpassant, il numero relativo alle 50 mosse, il numero di mossa 
 - quando hai finito occorre un programma di validazione della stringa: ad occhio non si vedono gli errori.
 - basta un errore e occorre rivedere l'intera stringa
-- una AI con LLM è predittiva potrebbe facilmente errare in uno diquesti passaggi: potrebbe mettere un pezzo in più o in meno, mettere un re sotto scacco etc. E per essere sicuri serve un validazione esterna, nonostante che la FEN abbia delle regole 
+- una AI con LLM è predittiva, non fa i calcoli se non gli è imposto, e potrebbe facilmente errare in uno diquesti passaggi: potrebbe mettere un pezzo in più o in meno, mettere un re sotto scacco, mettere un pedone in più,  etc. E per essere sicuri serve una validazione esterna, nonostante che la FEN abbia delle regole precise
 
 La ROTN ha descrittori fissi ed è più semplice e naturale a scriverla sia per umano che per AI. Gli errori sono visibili a occhio e la velocità di scrittura è nettamente superiore per tutti e tre casi.
 è un elenco d quello che hai in quel momento e la validazione può farla direttamente il programma di scacchi mentre la carica.
+Il vantaggio è notevole se hai bisogno della AI per generarti moltissime posizioni didattiche.
 
-Ricorda anche che stiamo parlando di applicativo digitale che supera problematiche di un tempo. La FEN serviva anche per le sospensioni di partite. Ci si segnava la FEN, poi l'uomo, alla ripresa della partita, interpretava la FEN e rimetteva secondo la FEN i pezzi sulla scacchiera. Con Scacchi-it quando sospendi la partita con CtrlS dai un nome al file di sospensione, unica cosa da ricordare, poi quando si riprende la partita si fa CtrlR col nome del file da caricare. Comodo per un eventuale arbitro, per i non vedenti e anche per i normodotati.
+Ricorda anche che stiamo parlando di applicativo digitale che supera problematiche di un tempo. La FEN serviva anche per le sospensioni di partite. Ci si segnava la FEN, poi l'uomo, alla ripresa della partita, interpretava la FEN e rimetteva secondo la FEN i pezzi sulla scacchiera. Con Scacchi-it quando sospendi la partita con CtrlS dai un nome al file di sospensione, unica cosa da ricordare, poi quando si riprende la partita si fa CtrlR col nome del file da caricare. Comodo per i non vedenti e anche per i normodotati. 
+Il vantaggio è solo in offline principalmente. In online visto la funzione di Scacchi-it in ambito partite amatoriali ci si aspetta una partita con un tempo concordato per terminarla in al massimo 3-4 ore, senza complicare la parte online. 
 
 Se il mondo avesse seguito sempre la consuetudine non si avrebbe mai avuto innovazione.
 
-Blind-firste offline-first
+Blinds-first e offline-first
 Il mio tentativo è stato di ribaltare il paradigma seguito finora. Prima era l'uomo che si doveva adattare a strumenti, regolamenti e burocrazia. Oggi ho messo al centro l'uomo, vedente e non vedente, e adattato gli strumenti a esso. Spero che ciò avvenga per necessità anche sui restanti fronti.
 Questo ribaltamento di paradigma coinvolge, vantaggiosamente e contemporaneamente, gioco, didattica alla pari, editoria e autonomia e integrazione dei non vedenti, creando democrazia culturale e apertura ai meno abbienti.
 
@@ -86,7 +88,9 @@ Scacchi-it riduce il carico cognitivo, anche e soprattutto nella didattica: fen 
  
 Questo semplifica e avvicina rapidamente alla qualità del gioco, evidenziando subito le capacità dell'individuo di esprimere la sua forza intellettuale e divertendosi.
 
-Il principio per abbassare il carico cognitivo è che l'utente deve giocare e non conoscere i formati, competenza solo degli sviluppatori. Il che è realizzabile scalando i formati sotto cofano, ovvero di un livello logico.
+Immagina la didattica fatta a bambini e ragazzi tra i 6 e i 13 anni: occorre innanzitutto farli giocare, divertire, oltre a insegnare come si gioca, in modo da avere basso carico cognitivo, altrimenti il gioco sembra noioso o difficile e può provocare abbandono. Certe cose si possono imparare in seguito in poco tempo, come la FEN. Se il ragazzo è appassionato e vuole partecipare ai tornei ufficiali la FEN la impara subito, anzi se la divora.
+
+Il principio didattico per abbassare il carico cognitivo è che l'utente deve giocare e non conoscere i formati, competenza solo degli sviluppatori. Il che è realizzabile scalando i formati sotto cofano, ovvero di un livello logico.
 Scacchi-it, per esempio, ha l'Openings Trainer che fa addestrare alle aperture, leggendo file pgn, oppure lavora con i comandi uci, passando la FEN a stockfish.
 Ma il giocatore ignora totalmente i formati.
 Altrimenti si aumenta il carico cognitivo estrinseco), ostacolando l'apprendimento del gioco vero e proprio.
@@ -98,16 +102,15 @@ Scacchi-it non è un gioco per non vedenti. È una palestra neuroscientifica inc
 Ti invito a fare la seguente ricerca su Google inserendo la frase:
 curva di apprendimento negli scacchi attraverso l'ecosistema tiflologico Scacchi-it e la specifica formale ROTN carico cognitivo e abbandoni
 
-
 Sul mio blog https://redyouman.github.io/ nel 2026 tra Settembre e Novembre ho pubblicato un corpus di articoli su neuroscienza, psicologia, epistemologia, sociologia, didattica , metodologia e metriche come le Human Interaction Cognition (HIC) con la bibliografia  relativa. Essi fanno da infrastruttura e cornice alla visione che ha portato alla creazione di Scacchi-it. 
 Le metriche HIC sono importanti perchè non sono le solite metriche sulla precisione della mossa, gli errori etc ma danno una visione nel tempo dei progressi cognitivi di un giocatore o di un allievo.
 
 Ti invito a leggerli, insieme a quelli che troverai sul repository come importanti per i concetti di base e la specifica formale della ROTN. 
 
-Registrato su Zenodo (CERN) a cura di _Rosario Turco_
+Sia Scacchi-it che la ROTN sono Registrati su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
-
+Questi dioi permettono ai ricercatori in ambito informatica, psicologia, neuroscienze e tiflologia di citare nei loro paper di ricerca o di tesi universitarie questo progetto open source. 
 > *Licenze: documentazione - CC BY-SA 4.0 | Software - GPLv3*
 > _Tutto il progetto è rilasciato in open source senza scopo di lucro per finalità tiflologiche e inclusive._
 
