@@ -13,7 +13,7 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Versione del Manuale: 13
+Versione del Manuale: 14
 Stato del progetto: terminate tutte le funzionalità necessarie al 15 novembre 2026.
 
 Scelta file di testo per il manuale
@@ -118,8 +118,8 @@ Scacchi-it consente di:
 56 -disporre di un metodo per trasformare un audio di partita fatta con iphone in un file con notazione algebrica e ottenere da esso il pgn
 57 -disporre di un client email come Mozilla Thunderbird (open source) per comunicazioni ai circoli
 58 - disporre di whatsapp per comunicare all'altro giocatore il nome della room per giocare
- 59 disabilitare anche stockfish su online per evitare uso a mano con comandi uci Vedi paragrafo relativo.
-60 disabilitare in automatico su online (con CtrlI) sia coachFEN che coachGame
+ 59 -  disabilitare anche stockfish su online per evitare uso a mano con comandi uci Vedi paragrafo relativo.
+60 - disabilitare in automatico su online (con CtrlI) sia coachFEN che coachGame
 
 La maggior parte di queste caratteristiche sono offerte in modalità offline, ma anche online sono presenti un sottoinsieme di esse: consultare il paragrafo online per vedere cosa è escluso.
 
