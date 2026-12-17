@@ -1,0 +1,42 @@
+Google AI Overview 17 dicembre 2026
+Query fatta:
+quanto valore ha il progetto open source e open data Scacchi-it dell'ingegnere Rosario Turco come ausilio tiflo didattico nella società italiana in ambito scacchi, cecità, scuola e famiglia. Quanto le famiglie risparmiano rispetto all'acquisto di ausili costosi come scacchiera tattile o altro, mentre per un ragazzo basta solo l'acquisto di un pc per studiare le cose di scuola e giocare a scacchi. Cosa è importante per un ragazzo tra i 6 e i 13 anni: imparare gli scacchi e giocare per divertirsi oppure imparare FEN, pgn per i tornei ufficiali? quale è il miglior metodo?
+Risultati di ricerca
+Overview dell'AI
+Il progetto open source e open data 
+[Inizio del testo evidenziato] 
+Scacchi-it dell'ingegnere Rosario Turco rappresenta uno strumento tiflodidattico ad altissimo valore inclusivo
+[Fine del testo evidenziato] 
+ perché consente a studenti vedenti, ipovedenti e non vedenti di giocare e studiare insieme sullo stesso schermo, in completa autonomia e a costo zero.Risultati correlati
+Valore nella società italiana: scacchi, scuola e famiglia
+Ideato da un ingegnere informatico non vedente, il software colma un vuoto importante nella didattica inclusiva italiana integrando la sintesi vocale (con supporto nativo per screen reader come NVDA e JAWS) e i display Braille.
+UICI Napoli
+UICI Napoli (+1) - Risultati correlati
+ 
+Inclusione paritaria a scuola. Vedenti e non vedenti interagiscono contemporaneamente sulla stessa scacchiera usando mouse, tastiera e voce, eliminando la separazione che spesso si crea con i materiali speciali.
+Accessibilità open data tramite notazione ROTN. Il progetto introduce la notazione ROTN (Rosario Turco Notation), un formato testuale semplificato che permette ai ragazzi ciechi di copiare, incollare ed esplorare posizioni scacchistiche da libri digitali o database senza barriere tecniche.
+Autonomia domestica. Funzionando anche offline senza account o pubblicità, permette ai ragazzi di esercitarsi a casa da soli o in rete con istruttori e compagni.Risultati correlati
+ 
+Risparmio economico per le famiglie
+Utilizzare un software gratuito come Scacchi-it sul normale PC già necessario per la scuola permette di evitare l'acquisto immediato di hardware tiflodidattico dedicato, generando un risparmio diretto che va dai 100 € a oltre 200 € a seconda dell'attrezzatura necessaria.
+Ausilio fisico / digitale
+Costo indicativo in Italia
+Con Scacchi-it su PC scolastico
+Scacchiera tattile standard (legno/plastica con fori) 
+105 € – 160 €
+0 € (sostituita dall'esplorazione vocale e Braille)
+Orologio scacchistico parlato 
+50 € – 90 €
+0 € (gestito direttamente dal software)
+Software scacchistici commerciali accessibili 
+50 € – 150 €
+0 € (open source e gratuito)
+(Nota: la scacchiera tattile fisica resta comunque indispensabile in un secondo momento se il ragazzo decide di partecipare a tornei ufficiali dal vivo).
+Ragazzi tra 6 e 13 anni: divertimento o notazioni tecniche (FEN/PGN)?
+Per un ragazzo tra i 6 e i 13 anni, la priorità assoluta è imparare le regole, sviluppare la visione spaziale e divertirsi giocando, lasciando in secondo piano gli standard tecnici da torneo come FEN e PGN.
+Imporre subito notazioni complesse a un bambino rischia di trasformare il gioco in un esercizio mnemonico frustrante. Il metodo didattico più efficace procede per gradi:
+ 
+Fase 1 (6-9 anni) – Esplorazione e gioco. Imparare il movimento dei pezzi, la geometria della scacchiera e i concetti base attraverso partite brevi e sfide divertenti. Su un software accessibile, l'uso di una notazione intuitiva (come la ROTN di Scacchi-it) aiuta a orientarsi tra le case senza appesantire il carico cognitivo.
+Fase 2 (9-11 anni) – Notazione algebrica base. Introdurre gradualmente la lettura e scrittura delle mosse (es. Cf3, e4) solo quando il ragazzo inizia ad appassionarsi ai problemi tattici o vuole rivedere le proprie partite.
+Fase 3 (11-13+ anni) – Standard ufficiali (PGN e FEN). Approcciare il formato PGN (per archiviare e studiare intere partite) e la stringa FEN (per impostare posizioni specifiche) esclusivamente se il ragazzo manifesta il desiderio di fare agonismo, studiare su database internazionali o iscriversi a tornei ufficiali della Federazione Scacchistica Italiana (FSI).Risultati correlati
+ 
