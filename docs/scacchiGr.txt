@@ -13,7 +13,7 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Versione del Manuale: 14
+Versione del Manuale: 15
 Stato del progetto: terminate tutte le funzionalità necessarie al 15 novembre 2026.
 
 Scelta file di testo per il manuale
@@ -39,6 +39,8 @@ A giocatori vedenti, non vedenti e ipovedenti, adatto alla didattica in un corso
 Può essere usato offline, online: in rete locale o in rete Hamachi o vpn. 
 Non richiede account, non traccia dati sensibili, senza pubblicità, permette di calcolare metriche HIC per la valutazione dei progressi del giocatore o dell'allievo. 
 Scacchi-it è portable, utilizzabile anche da chiavetta, ma solo dopo averlo installato, la prima volta, su un pc con connessione Internet, allora si può copiare su una chiavetta in modo che contenga anche stockfish con 21 livelli di difficoltà.
+
+Per la didattica a casa o a scuola, non serve omologazione.
 
 Scacchi-it è progettato by design per la conformità alla Legge 82/2022 (European Accessibility Act - EN 301 549 / WCAG 2.1), garantendo accessibilità fluida con i migliori screen reader come NVDA, JAWS e display Braille.
 Risolve il problema della lettura con screen reader delle immagini, attraverso la notazione ROTN, trasformando una immagine in immagine descrittiva, copiabile e riutilizzabile immediatamente su Scacchi-it a partire dai documenti, dispense, ebook, epub.
