@@ -13,7 +13,7 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Versione del Manuale: 16
+Versione del Manuale: 18
 Stato del progetto: terminate tutte le funzionalità necessarie al 15 novembre 2026.
 
 Scelta file di testo per il manuale
@@ -45,6 +45,15 @@ Per la didattica non è necessario che Scacchi-it sia omologato.
 Scacchi-it è progettato by design per la conformità alla Legge 82/2022 (European Accessibility Act - EN 301 549 / WCAG 2.1), garantendo accessibilità fluida con i migliori screen reader come NVDA, JAWS e display Braille.
 Risolve il problema della lettura con screen reader delle immagini, attraverso la notazione ROTN, trasformando una immagine in immagine descrittiva, copiabile e riutilizzabile immediatamente su Scacchi-it a partire dai documenti, dispense, ebook, epub.
 Scacchi-it da autonomia totale ai non vedenti e ipovedenti con screen reader per tutte le funzionalità disponibili, per tutto il gioco offline o online.
+
+Pedagogia nella scuola italiana
+Nella scuola italiana, la pedagogia non considera gli scacchi come un semplice fine agonistico, ma come uno strumento educativo trasversale per lo sviluppo cognitivo, metacognitivo e relazionale, formalizzato attraverso protocolli d'intesa ministeriali e raccomandazioni europee piuttosto che come materia curricolare obbligatoria.
+Cosa richiede la pedagogia? L'approccio pedagogico e didattico (promosso anche da enti di ricerca come INDIRE) si concentra sull'uso del gioco come mezzo formativo:
+
+Sviluppo logico-matematico e problem solving. Allenamento al ragionamento ipotetico-deduttivo, alla pianificazione e alla previsione delle conseguenze.
+Competenze metacognitive e attenzione. Potenziamento della memoria, della concentrazione e della capacità di riflettere sui propri errori prima di agire.
+Educazione socio-emotiva e inclusione. Rispetto delle regole e dell'avversario, gestione dell'emotività (sconfitta/vittoria) e integrazione di alunni con Bisogni Educativi Speciali (BES) o diverse abilità.
+Psicomotricità (nella scuola primaria). Uso della scacchiera gigante a terra (giocomotricità) per associare l'orientamento spaziale e il movimento corporeo all'apprendimento delle regole.
 
  Introduzione al programma Scacchi-it 
 Esso è un progetto italiano gratuito, , una piattaforma completa offline /online, ascoltabile con sintesi vocale, consigliato ai non vedenti, ma con grafica per consentire di giocare anche alle persone vedenti.
