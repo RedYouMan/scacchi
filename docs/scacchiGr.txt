@@ -13,7 +13,7 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Versione del Manuale: 19
+Versione del Manuale: 20
 Stato del progetto: terminate tutte le funzionalità necessarie al 15 novembre 2026.
 
 Scelta file di testo per il manuale
@@ -55,7 +55,7 @@ Competenze metacognitive e attenzione. Potenziamento della memoria, della concen
 Educazione socio-emotiva e inclusione. Rispetto delle regole e dell'avversario, gestione dell'emotività (sconfitta/vittoria) e integrazione di alunni con Bisogni Educativi Speciali (BES) o diverse abilità.
 Psicomotricità (nella scuola primaria). Uso della scacchiera gigante a terra (giocomotricità) per associare l'orientamento spaziale e il movimento corporeo all'apprendimento delle regole.
 
-Scacchi-it per tale motivo permette, come ecosistema software, la semplicità d'uso, l'accessibilità , l'autonomia totale del non vedente e varie funzioni specifiche di analisi. 
+Scacchi-it per tale motivo permette, come ecosistema software, la semplicità d'uso, l'accessibilità , la sintesi vocale, l'autonomia totale del non vedente e varie funzioni specifiche di analisi. 
  
 Introduzione al programma Scacchi-it 
 Esso è un progetto italiano gratuito, , una piattaforma completa offline /online, ascoltabile con sintesi vocale, consigliato ai non vedenti, ma con grafica per consentire di giocare anche alle persone vedenti.
