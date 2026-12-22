@@ -13,7 +13,7 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Versione del Manuale: 22
+Versione del Manuale: 24
 Stato del progetto: terminate tutte le funzionalità necessarie al 15 novembre 2026.
 
 Scelta file di testo per il manuale
@@ -79,8 +79,13 @@ Si può scaricare facilmente dalla pagina Downloads di NVDA Italia (https://www.
 
 Nota pratica per le scuole: Poiché le connessioni internet degli istituti scolastici possono talvolta risultare lente o soggette a filtri di rete, si consiglia di scaricare il file di installazione di NVDA preventivamente da casa (o su una chiavetta USB) per poi installarlo rapidamente sui PC della scuola.
 
-I tre comandi fondamentali NVDA su windows sono:
-Ctrl + Alt + N per avviarlo e Ctrl per zittirlo. Infine per spegnere il pc posizionarsi sul desktop con Win + D  e fare Alt+F4 seguito da tasto return. 
+I duecomandi fondamentali NVDA su windows sono:
+Ctrl + Alt + N per avviarlo e Ctrl per zittirlo. Infine per spegnere il pc la manovra più semplice è Ctrl+Alt+Canc.
+
+Al di là dell'uso limitato del pc all'utilizzo del programma Scacchi-it, se si vuole rendere indipendente sul pc un non vedente, occorre insegnare per una settimana a usare la tastiera , mettendo gli indici sui due tasti con i pirulini ovvero la f e la j. E dopo devonoimparare a sinistra della f, a destra della j e in mezzo tra f e j quali lettere ci sono. 
+Poi si devono spostare una riga sopra e imparare quei tasti e una riga sotto e imparare gli altri.
+Per i numeri si deve imparare il tastierino numerico mettendo l'indice sul pirulino del tasto 5 e imparando gli altri tasti, avendo di riferimento il 5.
+Il come fare è a totale discrezione dell'istruttore e se il non vedente ha già un computer a casa dove allenarsi con NVDA e una cuffia.
  
 Introduzione al programma Scacchi-it 
 Esso è un progetto italiano gratuito, , una piattaforma completa offline /online, ascoltabile con sintesi vocale, consigliato ai non vedenti, ma con grafica per consentire di giocare anche alle persone vedenti.
