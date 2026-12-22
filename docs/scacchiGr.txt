@@ -13,7 +13,7 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Versione del Manuale: 20
+Versione del Manuale: 21
 Stato del progetto: terminate tutte le funzionalità necessarie al 15 novembre 2026.
 
 Scelta file di testo per il manuale
@@ -56,6 +56,31 @@ Educazione socio-emotiva e inclusione. Rispetto delle regole e dell'avversario, 
 Psicomotricità (nella scuola primaria). Uso della scacchiera gigante a terra (giocomotricità) per associare l'orientamento spaziale e il movimento corporeo all'apprendimento delle regole.
 
 Scacchi-it per tale motivo permette, come ecosistema software, la semplicità d'uso, l'accessibilità , la sintesi vocale, l'autonomia totale del non vedente e varie funzioni specifiche di analisi. 
+
+Utilizzo dello screen reader NVDA 
+L'installazione dello screen reader NVDA (NonVisual Desktop Access) non è sempre obbligatoria per utilizzare Scacchi-it, ma diventa fondamentale in base alla composizione della classe e al grado di autonomia richiesto allo studente.
+
+1. Classe composta da soli studenti vedenti
+
+In questo contesto NVDA non è necessario. Il programma Scacchi-it integra già una propria sintesi vocale che legge mosse, posizioni e messaggi. Il software può quindi essere utilizzato direttamente sia sui singoli PC Windows sia sulla LIM (Lavagna Interattiva Multimediale) per lezioni frontali e dimostrazioni collettive.
+
+2. Classe mista (studenti vedenti e non vedenti)
+
+In presenza di alunni non vedenti, le modalità d'uso si dividono in due scenari:
+• Lezione frontale alla LIM: Se il docente gestisce la lezione alla lavagna interattiva, NVDA non è indispensabile. L'alunno non vedente può seguire agevolmente la spiegazione ascoltando la voce dell'insegnante unita alla sintesi vocale nativa di Scacchi-it, senza dover interagire direttamente con il computer.
+• Postazione singola per lo studente non vedente: Sul PC assegnato all'alunno non vedente è necessario installare NVDA. Lo screen reader serve infatti a garantirgli la piena autonomia nella gestione del sistema operativo Windows prima e dopo l'avvio del gioco. In particolare, grazie a NVDA e una cuffia lo studente potrà eseguire in totale indipendenza almeno due operazioni essenziali:
+	1. Avviare il prompt dei comandi e il gioco: aprire il menu Start e digitare cmd), aprire la console e spostarsi nella cartella del programma digitando cd Desktop\scacchi-it per avviare l'applicazione.
+	2. Esplorare le risorse del PC: utilizzare la scorciatoia Win + E per aprire Esplora file e navigare tra le cartelle sul Desktop o nei documenti.
+
+Dove scaricare NVDA e consigli per l'installazione
+
+NVDA è un software gratuito e open source. È possibile scaricare l'ultima versione in italiano dal sito ufficiale della community italiana oppure dal portale internazionale di NV Access.
+Si può scaricare facilmente dalla pagina Downloads di NVDA Italia (https://www.nvda.it/download
+
+Nota pratica per le scuole: Poiché le connessioni internet degli istituti scolastici possono talvolta risultare lente o soggette a filtri di rete, si consiglia di scaricare il file di installazione di NVDA preventivamente da casa (o su una chiavetta USB) per poi installarlo rapidamente sui PC della scuola.
+
+I tre comandi fondamentali NVDA su windows sono:
+Ctrl + Alt + N per avviarlo e Ctrl per zittirlo. Infine per spegnere il pc posizionarsi sul desktop con Win + D  e fare Alt+F4 seguito da tasto return. 
  
 Introduzione al programma Scacchi-it 
 Esso è un progetto italiano gratuito, , una piattaforma completa offline /online, ascoltabile con sintesi vocale, consigliato ai non vedenti, ma con grafica per consentire di giocare anche alle persone vedenti.
