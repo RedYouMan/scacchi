@@ -13,7 +13,7 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Versione del Manuale: 21
+Versione del Manuale: 22
 Stato del progetto: terminate tutte le funzionalità necessarie al 15 novembre 2026.
 
 Scelta file di testo per il manuale
@@ -69,7 +69,7 @@ In questo contesto NVDA non è necessario. Il programma Scacchi-it integra già 
 In presenza di alunni non vedenti, le modalità d'uso si dividono in due scenari:
 • Lezione frontale alla LIM: Se il docente gestisce la lezione alla lavagna interattiva, NVDA non è indispensabile. L'alunno non vedente può seguire agevolmente la spiegazione ascoltando la voce dell'insegnante unita alla sintesi vocale nativa di Scacchi-it, senza dover interagire direttamente con il computer.
 • Postazione singola per lo studente non vedente: Sul PC assegnato all'alunno non vedente è necessario installare NVDA. Lo screen reader serve infatti a garantirgli la piena autonomia nella gestione del sistema operativo Windows prima e dopo l'avvio del gioco. In particolare, grazie a NVDA e una cuffia lo studente potrà eseguire in totale indipendenza almeno due operazioni essenziali:
-	1. Avviare il prompt dei comandi e il gioco: aprire il menu Start e digitare cmd), aprire la console e spostarsi nella cartella del programma digitando cd Desktop\scacchi-it per avviare l'applicazione.
+	1. Avviare il prompt dei comandi e il gioco: aprire il menu Start con tasto win e digitare cmd), aprire la console e spostarsi nella cartella del programma digitando cd Desktop\scacchi-it per avviare l'applicazione.
 	2. Esplorare le risorse del PC: utilizzare la scorciatoia Win + E per aprire Esplora file e navigare tra le cartelle sul Desktop o nei documenti.
 
 Dove scaricare NVDA e consigli per l'installazione
@@ -201,21 +201,28 @@ Scacchi-it Applicativi indipendenti, costituita da:
 2. coachGame
 3. clock-start  
 
-Usare Scacchi-it da chiavetta USB
-Se devi usare Scacchi-it su chiavetta USB, ti conviene fare i seguenti passi:
-1. scompatta scacchigr.7z prima sul desktop di un pc in un ambiente che dispone di una connessione INTERNET stabile e segui i paragrafi successivi. Questo ti permetterà di far scaricare alla prima installazione anche stockfish. 
-Infatti quando la scompattazione del 7z sul pc è completata, entra nella cartella scacchi-it e fai anche il comando 
+Installare Scacchi-it da chiavetta USB (per istruttori)
+Se devi usare Scacchi-it su chiavetta USB, ti conviene in un ambiente con Internet stabile installarlo prima su un pc e fare i seguenti passi:
+0. scarica  Scacchi-it dalla pagina https://redyouman.github.io/blog/2026/04/18/tuttoscacchi.html. Copia lo zip dalla cartella Downloads alla cartella Desktop. 
+Il comando puoi farlo da console con 
+win+cmd. Qua dal prompt dopo c:\users\ scoprirai anche il nome dell'utente del pc.  
+Ora servono i comandi:
+cd c:\users\<vostro utente>\Downloads
+copy scacchigr.7z c:\users\<vostro utente>\Desktop\*
+Può capitarti che Windows Defender ti chieda se sei sicuro di voler installare, tale zip, rispondere di proseguire. Se, invece, Windows Defender considera lo zip una minaccia, guarda nei paragrafi successivi come escludere a Windows Defender lo zip scacchigr.7z per proseguire la installazione. Inoltre userai lo stesso metodo anche dopo che hai unzippato sul Desktop lo zip e si è creata la cartella scacchi-it, aggiungere a Windows Defender anche la cartella scacchi-it. 
+1. dopo l'unzip sul Desktop di scacchigr.7z ci serve che il programma scarichi anche stockfish. Infatti quando la scompattazione del 7z sul pc è completata, entra nella cartella scacchi-it e fai anche il comando 
 scacchi-start 
 questo, vedendo l'assenza di stockfish, ti farà partire l'installer per stockfish.
-Dopo aver installato con i paragrafi successivi Scacchi-it (anche per le problematiche Windows Defender) ritorna a questo paragrafo e fai:
-2. copia l'intera cartella scacchi-it sulla chiavetta USB
+Poi fai il punto successivo: 
+2. dal desktop del pc trascina col mouse la cartella scacchi-it sulla chiavetta USB
 Ora la chiavetta è pronta e puoi usarla in due modi:
-- per copiare il tutto in un pc che si trova in un ambiente dove non c'è INTERNET
+- per trascinare col mouse la cartella scacchi-it sul Desktop del pc (consigliato)
 - oppure giocare da chiavetta direttamente, spostandoti su essa 
 
 Valuta la tua situazione per capire quale delle due è per te migliore.
-
-Download e Windows Defender 
+Ricorda che anche sul pc dove copi il contenuto della chiavetta, con Windows Defender devi sia accettare di continuare e escludere ad esso la cartella scacchi-it. Consultare il paragrafo che parla di Windows Defender che fornisce il procedimento per escludere un file o unacartella.
+ 
+Download di Scacchi-it e Windows Defender 
 Da browser sul link https://redyouman.github.io/blog/2026/04/18/tuttoscacchi.html
 Trovate il link per scaricare Scacchi-it.
 Lo zip verrà posto in Downloads. 
@@ -225,14 +232,20 @@ PER evitare che Windows Defender consideri una minaccia lo zip lo dovrete esclud
 2. Vai su Protezione da virus e minacce e clicca su Gestisci impostazioni.
 3. Scorri fino in fondo alla voce Esclusioni e clicca su Aggiungi o rimuovi esclusioni.
 
-Aggiungete lo zip. 
+Aggiungete il nome dello zip: scacchigr.7z. 
 
 Nota sul tasto Win
 Negli ultimi aggiornamenti di Windows, il tasto Win con una sola lettera spesso individua più programmi, rimanendo dubbioso su cosa darvi. Ad esempio Win+E non va bene dovete mettere almeno tre lettere: Win+Esp per attivare "Esplora File".
 Stessa cosa per il prompt dei comandi:prima bastava Win+c adesso è meglio digitare Win+comandi oppure Winn+prompt. 
 Ricordate che ciò che mettete dopo Win finisce in una casella di ricerca, quindi potete mettere anche il nome per esteso. 
 
-Installazione con "Esplora File" 
+Ora vi mostro due modi di installare le cose. Scegliete quella che per voi risulta più semplice.
+Il primo metodo è orientato a non vedenti in modo che possano installare da soli a casa, il secondo per gli istruttori.
+
+Controllate se avete 7zip. Il controllo lo potete fare facendo win + 7zip, se lo trova tutto ok. Altrimenti consiglio di installarlo. É gratuito. Si scarica da:
+ https://www.7-zip.org/download.html).
+
+Installazione con "Esplora File" (consigliato a non vedenti) 
 Fate Win+E + return per "Esplora file" e cercate la cartella Downloads.
 
 Nota: nel seguito Fn (tasto Funzione) va usato solo se a sinistra della barra spaziatrice avete quattro tasti. Se ne avete solo tre, valgono le stesse operazioni di sotto senza fare Fn. 
@@ -266,6 +279,9 @@ Leggere anche paragrafo Installer di stockfish, per avere supporto su varie prob
 Installazione con comandi da prompt
 Come alternativa al paragrafo precedente si possono fare i comandi a mano. Se avete già fatto il paragrafo precedente, questo lo potrete saltare.
 Si seguono i seguenti step:
+Quando aprite la console con win+cmd vedrete apparire il prompt con nome del vostro utente, scritto dopo c:\users\.
+Ora dovete fare:
+0- da prompt fare cd c:\users\<vostro utente>\Downloads e poi fare copy scacchigr.7z c:\users\<vostro utente>\Desktop\*
 1 - unzippare in Desktop lo zip in modo che vi crei la directory scacchi-it.
 Tale operazione la potreste fare con Win+E + return per "Esplora file", andare sullo zip e con Fn+"menu contestuale" e cercare 7zip per fare Estrai qui. 
 2 - Aggiungete a Windows Defender la cartella scacchi-it 
