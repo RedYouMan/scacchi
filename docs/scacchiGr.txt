@@ -13,7 +13,7 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Versione del Manuale: 24
+Versione del Manuale: 25
 Stato del progetto: terminate tutte le funzionalità necessarie al 15 novembre 2026.
 
 Scelta file di testo per il manuale
@@ -962,6 +962,7 @@ Giocare online
 Si può giocare nella stessa rete o su Internet, con giocatori su reti diverse.
 Il server è multiplayer e assegna al bianco il nome della room da utilizzare.
 Il bianco comunicherà via email o whatsapp al nero il nome della room e attenderà, prima di fare la mossa, che il nero sia connesso.
+A scuola può essere l'istruttore stesso che comunica al nero il nome della room, per semplicità e per sapere quale è la room dove giocano i due giocatori.
 
 Perchè usare un proprio server
 I motivi possono essere diversi:
@@ -1025,6 +1026,7 @@ Suggerimento al Bianco: usare 1 per giocare in bianco su online.
 Suggerimento al Nero: prima di fare 	CtrlI, fare CtrlG per stare dalla parte del Nero e usare 2 per giocare in Nero su online. 
 Il server assegna al Bianco il nome della room con cui accedere e che va comunicata al Nero. 
 I non vedenti possono catturare il nome della room dalla console facendo prima CtrlA sulla console seguito da copia CtrlC e incollarlo su un notepad e trovare il nome della room da copiare e comunicare al Nero, magari con whatsapp.
+Oppure a scuola c'è l'aiuto dell'istruttore per passare il nome al Nero.
 4. se il nero è collegato, il bianco può fare la prima mossa
 5. dopo una mossa il programma segnala come sempre quale numero di mossa si dovrà fare successivamente
 6. ogni giocatore vede la mossa fatta dall'altro
@@ -1327,8 +1329,9 @@ per inviare le email viene fornito unmanualetto Per come configurare il client d
 https://github.com/RedYouMan/redyouman.github.io/raw/main/_posts/tutorials/client-di-posta-thunderbird.txt
 
 Whatsapp
-Il client whatsapp servirà soltanto per comunicare all'altro giocatore il nome della room pe rgioco su rete.
+Il client whatsapp servirà soltanto per comunicare all'altro giocatore Nero il nome della room per gioco su rete.
 Fondamentale avere su pc la versione di whatsapp.
+A scuola in rete locale sarà l'istruttore ad aiutare a riferire il nome della room al nero.
 
 disabilitare anche stockfish su online per evitare uso a mano con comandi uci 
 Da notare che per il gioco online già non sono attivabili coachGame e coachFEN.
