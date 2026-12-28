@@ -434,7 +434,6 @@ Durante il gioco nel cambio turno, posiziona il giocatore nel suo schieramento i
 
 La funzionalità Ctrl+D consente una analisi dello schieramento del colore desiderato, utile per il riconoscimento di pattern di gioco.
 
-Scacchi-it copre una cinquantina di funzionalità.
 
 Test
 I test possono farsi prendendo i file dalla directory test e ponendoli in directory problemi per caricarli con cntrlP.

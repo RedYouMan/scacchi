@@ -13,7 +13,7 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Versione del Manuale: 26
+Versione del Manuale: 27
 Stato del progetto: terminate tutte le funzionalità necessarie al 15 novembre 2026.
 
 Scelta file di testo per il manuale
@@ -113,7 +113,7 @@ Scacchi-it consente di:
 8 - caricare dei problemi scacchistici da risolvere (CtrlP)
 9 - poter fare l'undo delle mosse nella fase di studio e non di gioco (annullamento delle mosse CtrlU) 
 10 - controllare che le mosse siano corrette rispetto alle regole dei pezzi
-11 - controllare lo scacco al re, lo scacco matto, lo stallo e le patte elementari
+11 - controllare lo scacco al re, lo scacco matto, lo stallo 
 12 - mettere a conoscenza, nel caso di ripresa di una partita, della possibilità dell'enpassant, verificandone l'utilizzo
 13 - fare Abbandono da parte del re (CtrlL)
 14 - scegliere di giocare contro il computer (CtrlZ)
@@ -940,23 +940,7 @@ Che succede se:
 
 Scacco al Re, scacco matto e stallo
 Tutte e tre le tipologie sono controllate dal motore grafico di Scacchi-it.
-
-Regole di Patta non controllate
-Innanzitutto la patta non può essere automatica ma deve essere richiesta da uno dei giocatori.
-Tuttavia essendo Scacchi-it un programma di studio e analisi, non sono controllate le seguenti regole di patta:
-a - Patta per le 50 mosse, che si verifica quando un giocatoreha raggiunto 50 mosse senza catture o movimento di pedoni. In tal caso al proprio turno può richiedere la patta.
-b - ripetizione della stessa posizione per tre volte
-c - re con pezzi che non permettono scacco matto contro re
-d - re con pezzi che non permettono scacco matto contro re con pezzi che, a loro volta, non permettono scacco matto
-
-Sono però controllate alcune patte teoriche elementari:
-- re contro re
-- re con alfiere (o cavallo) contro re
-- re con alfiere (o cavallo) contro re con alfiere (o cavallo)
- 
-Altre Regole di gioco
-Per le regole coinvolte potreste consultare Wikipedia.
-
+Per le patte si segue il regolamento degli scacchi.
 
 Giocare online
 Si può giocare nella stessa rete o su Internet, con giocatori su reti diverse.
