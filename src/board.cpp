@@ -159,7 +159,7 @@ void start_game()
     clearNoTouch();
     deleteUndo();
     callTextToSpeech(string("Benvenuti a Scacchi-it! Il gioco degli scacchi in italiano con interfaccia vocale. \n"));
-    cout << "Scacchi-it (C) 2025 versione 15.0 - Rosario Turco\n";
+    cout << "Scacchi-it (C) 2025 versione 15.1 - Rosario Turco\n";
 
     /*
     controllo esistenza di stockfish, altrimenti la prima volta lo scarica e lo estrae nella cartella engine
@@ -265,7 +265,8 @@ void playWhite()
     int status = 0;
 
     cheStallo('W'); // controllo se può muovere
-    patteElementari();
+    // le patte elementari sono state disabilitate essendo non sempre corrette e non vengono più rilevate
+    // patteElementari();
     if (stockfish_color != "Bianco" || stockfish_color.empty())
     {
         // per comodità porto il giocatore in e2
@@ -408,7 +409,8 @@ void playBlack()
     // controllo se può muovere
 
     cheStallo('B');
-    patteElementari();
+    // le patte elementari sono state disabilitate essendo non sempre corrette e non vengono più rilevate
+    // patteElementari();
     if (stockfish_color != "Nero" || stockfish_color.empty())
     {
         // Per comodità porto il giocatore in e7

@@ -82,8 +82,7 @@ void cheScacco(int m, int n, char who)
                         ultimaMossa.clear();
                         printf("Partita terminata\n");
                         callTextToSpeech(string("Partita terminata"));
-                        reStart()
-                        ;
+                        reStart();
                     }
                     else
                     {
@@ -788,7 +787,8 @@ string translateCastle(string move)
     }
     return "";
 }
-// controlla patta per solo i due re.
+
+// La funzione pattaElementare non viene più usata, essendo non sempre corretta e per dare i finali liberi da giocare.
 void patteElementari()
 {
 
