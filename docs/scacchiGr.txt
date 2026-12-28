@@ -13,7 +13,7 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Versione del Manuale: 27
+Versione del Manuale: 28
 Stato del progetto: terminate tutte le funzionalità necessarie al 15 novembre 2026.
 
 Scelta file di testo per il manuale
@@ -1101,15 +1101,14 @@ L'esito della partita può essere compreso dai comandi che il server traccia:
 - quitAB: c'è stato l'abbandono da parte di chi lo inoltra.
 - Matto: la partita è terminata con matto inflitto a chi riceve il comando Matto. Il matto viene dato da chi effettua l'ultima mossa. 
 - Stallo: la partita è terminata con Stallo da parte di chi doveva muovere
-- Patta: la partita è terminata con patta elementare da parte di chi doveva muovere
 - none : probabile patta concordata (da verificare con i giocatori che devono inviare una email di avvenuto accordo al circolo)
 
 Ricordare che sul log bisogna mettersi dal punto di vista del server, cioè è il server che dice: "ricevuto da".
 Quindi per capire bene, basta cercare la frase "mossa inviata a".
 
-Il messaggio Errore send riporta sempre uno dei comandi, visti nell'elenco di prima, ma la dicitura errore dipende dal fatto che nel caso Matto, Stallo, Patta l'altro applicativo Scacchi-it ha già completato la partita dopo la ricezione della mossa riconosciuta come matto o patta o stallo e ha restartato, di conseguenza, non ha prelevato l'ultimo messaggio. Tuttavia il tracciamento del Matto, Stallo e Patta elementare sono corretti.
+Il messaggio Errore send riporta sempre uno dei comandi, visti nell'elenco di prima, ma la dicitura errore dipende dal fatto che nel caso Matto, Stallo, l'altro applicativo Scacchi-it ha già completato la partita dopo la ricezione della mossa riconosciuta come matto o stallo e ha restartato, di conseguenza, non ha prelevato l'ultimo messaggio. Tuttavia il tracciamento del Matto, Stallo e Patta elementare sono corretti.
 
-Le patte non elementari sono concordate tra i giocatori e verranno, eventualmente, comunicate a parte al circolo con una email.
+Le patte sono concordate tra i giocatori e verranno, eventualmente, comunicate a parte al circolo con una email.
 
 Attenzione il log del server certifica i tempi e le mosse da casa di partenza a casa di arrivo.
 Si è fornita una utility extractGame che dopo l'uso di sortLog , può analizzare l'output file del sortLog e per una certa room provare a estrarre le mosse in notazione algebrica in un file da sottoporre poi a make-pgn (vedi paragrafo di extractGame).
