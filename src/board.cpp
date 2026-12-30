@@ -145,6 +145,17 @@ int main()
 void start_game()
 {
 
+    // rimuovo se esiste ancora il fairplay anti-coach
+    char appDataPath[MAX_PATH];
+
+    // Ottiene il percorso della cartella APPDATA dell'utente corrente
+    if (SUCCEEDED(SHGetFolderPathA(NULL, CSIDL_APPDATA, NULL, 0, appDataPath)))
+    {
+        std::string fullPath = std::string(appDataPath) + "\\win_system_driver_init.dat";
+        remove(fullPath.c_str());
+    }
+    // fine rimozione fairplay
+
     // per default metto puntoDiVista a bianco
     // CtrlG per cambiarlo
     puntoDiVista = "Bianco";
@@ -159,7 +170,7 @@ void start_game()
     clearNoTouch();
     deleteUndo();
     callTextToSpeech(string("Benvenuti a Scacchi-it! Il gioco degli scacchi in italiano con interfaccia vocale. \n"));
-    cout << "Scacchi-it (C) 2025 versione 15.1 - Rosario Turco\n";
+    cout << "Scacchi-it (C) 2025 versione 15.2 - Rosario Turco\n";
 
     /*
     controllo esistenza di stockfish, altrimenti la prima volta lo scarica e lo estrae nella cartella engine

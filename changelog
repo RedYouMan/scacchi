@@ -1,6 +1,7 @@
-Versione: 15.1
-data: 28 Dicembre 2026
+Versione: 15.2
+data: 30 Dicembre 2026
 
+La versione 15.2 rende più robusta la pulizia del fairplay per la fase di cheating
 La versione 15.1 disabilita il controllo delle patte elementari non sempre corretto per lasciare liberi i finali
 La versione 15.0 corregge il messaggio in caso Ctrl-D con valore diverso da 1 o 2
 La versione 14.8 toglie un bug su CtrlD

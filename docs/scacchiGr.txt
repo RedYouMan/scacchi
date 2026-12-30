@@ -13,7 +13,7 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Versione del Manuale: 28
+Versione del Manuale: 30
 Stato del progetto: terminate tutte le funzionalità necessarie al 15 novembre 2026.
 
 Scelta file di testo per il manuale
@@ -21,7 +21,7 @@ Si è scelto di usare un file di testo, al posto di un professionale manuale in 
 Questo per il semplice motivo che un file di testo è il più accessibile possibile per un non vedente su browser con un screen reader. 
 
 Versione software disponibile 
-Sul sito è pubblicata la versione runtime 15.1 di Scacchi-it, che include anche tutti i plugin e da considerarsi la main stream stabile.
+Sul sito è pubblicata la versione runtime 15.2 di Scacchi-it, che include anche tutti i plugin e da considerarsi la main stream stabile.
 
 Per verificare la vostra versione ascoltate quando parte il programma oppure digitate CtrlH.
 
@@ -941,6 +941,11 @@ Che succede se:
 Scacco al Re, scacco matto e stallo
 Tutte e tre le tipologie sono controllate dal motore grafico di Scacchi-it.
 Per le patte si segue il regolamento degli scacchi.
+
+Allo scacco matto e allo stallo avviene il reset della scacchiera (Restart), dopo una ventina di secondi. Questa fase è necessaria per vari motivi:
+- far rendere conto dello scacco matto o dello stallo ai giocatori
+- se in online, per segnalare su log del server tale evento 
+
 
 Giocare online
 Si può giocare nella stessa rete o su Internet, con giocatori su reti diverse.
