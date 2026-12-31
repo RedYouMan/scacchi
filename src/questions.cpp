@@ -788,7 +788,7 @@ string translateCastle(string move)
     return "";
 }
 
-// La funzione pattaElementare non viene più usata, essendo non sempre corretta e per dare i finali liberi da giocare.
+// La funzione patteElementari non viene più usata, essendo non sempre corretta e per dare soprattutto i finali liberi da giocare.
 void patteElementari()
 {
 
@@ -803,8 +803,8 @@ void patteElementari()
             if (chessBoard[i][j].getBusySquare() && chessBoard[i][j].getChessPiece().getTypePiece() != KING && chessBoard[i][j].getChessPiece().getColorPiece() == 'W')
             {
                 numBianchi++;
-                // se Torre o Donna
-                if (chessBoard[i][j].getChessPiece().getTypePiece() == ROOK || chessBoard[i][j].getChessPiece().getTypePiece() == QUEEN)
+                // se Torre o Donna o Pedone
+                if (chessBoard[i][j].getChessPiece().getTypePiece() == ROOK || chessBoard[i][j].getChessPiece().getTypePiece() == QUEEN || chessBoard[i][j].getChessPiece().getTypePiece() == PAWN)
                 {
                     numAltroBianchi++;
                 }
@@ -817,7 +817,7 @@ void patteElementari()
             if (chessBoard[i][j].getBusySquare() && chessBoard[i][j].getChessPiece().getTypePiece() != KING && chessBoard[i][j].getChessPiece().getColorPiece() == 'B')
             {
                 numNeri++;
-                if (chessBoard[i][j].getChessPiece().getTypePiece() == ROOK || chessBoard[i][j].getChessPiece().getTypePiece() == QUEEN)
+                if (chessBoard[i][j].getChessPiece().getTypePiece() == ROOK || chessBoard[i][j].getChessPiece().getTypePiece() == QUEEN || chessBoard[i][j].getChessPiece().getTypePiece() == PAWN)
                 {
                     numAltroNeri++;
                 }
