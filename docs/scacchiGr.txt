@@ -13,7 +13,7 @@ Registrato su Zenodo (CERN) a cura di _Rosario Turco_
 DOI ROTN: https://doi.org/10.5281/zenodo.22737720
 DOI SCACCHI: https://doi.org/10.5281/zenodo.22737784
 
-Versione del Manuale: 30
+Versione del Manuale: 31
 Stato del progetto: terminate tutte le funzionalità necessarie al 15 novembre 2026.
 
 Scelta file di testo per il manuale
@@ -1108,16 +1108,18 @@ L'esito della partita può essere compreso dai comandi che il server traccia:
 - Stallo: la partita è terminata con Stallo da parte di chi doveva muovere
 - none : probabile patta concordata (da verificare con i giocatori che devono inviare una email di avvenuto accordo al circolo)
 
-Ricordare che sul log bisogna mettersi dal punto di vista del server, cioè è il server che dice: "ricevuto da".
+Se si concorda una patta durante il gioco online, oltre alla proposta di patta con AltP, seguita da Alt1 (accettata), occorre che:
+-  il giocatore che può muovere faccia la chiusura dell'applicativo con CtrlN o CtrlQ che permette il tracciamento su log del valore None, 
+- entrambi i giocatori facciano comunicazione al circolo via email della patta. Non è sufficiente il solo tracciamento None.
+ 
+Per comprendere il log, ricordare che bisogna mettersi dal punto di vista del server, cioè è il server che dice: "ricevuto da".
 Quindi per capire bene, basta cercare la frase "mossa inviata a".
 
 Il messaggio Errore send riporta sempre uno dei comandi, visti nell'elenco di prima, ma la dicitura errore dipende dal fatto che nel caso Matto, Stallo, l'altro applicativo Scacchi-it ha già completato la partita dopo la ricezione della mossa riconosciuta come matto o stallo e ha restartato, di conseguenza, non ha prelevato l'ultimo messaggio. Tuttavia il tracciamento del Matto, Stallo e Patta elementare sono corretti.
 
-Le patte sono concordate tra i giocatori e verranno, eventualmente, comunicate a parte al circolo con una email.
-
 Attenzione il log del server certifica i tempi e le mosse da casa di partenza a casa di arrivo.
 Si è fornita una utility extractGame che dopo l'uso di sortLog , può analizzare l'output file del sortLog e per una certa room provare a estrarre le mosse in notazione algebrica in un file da sottoporre poi a make-pgn (vedi paragrafo di extractGame).
-Avvertenza: dopo aver creato un file in notazione algebrica è fortemente consigliato verificare se catture, enpassant, promozioni siano state riportate correttamente.
+Avvertenza: con la utility dopo aver creato un file in notazione algebrica è fortemente consigliato verificare se catture, enpassant, promozioni siano state riportate correttamente.
 
 Verifica che il giocatore non abbia avuto aiuti da una AI esterna (sperimentale)
 Osservando il codice open source, quando si gioca online è inibito l'utilizzo di stockfish.
